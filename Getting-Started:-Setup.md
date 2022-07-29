@@ -3,3 +3,6 @@
 - Regardless of if you are making an AudioLink or DMX-powered scene, it is imperative you start here!
 - There will be some information about migrating a project at the bottom as well!
 
+
+## Project Setup
+
