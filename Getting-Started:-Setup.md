@@ -67,4 +67,20 @@ So, what do these two buttons do? They spawn the two prefabs required for VRSL t
 
 As stated before, the depth light/directional light prefab is required for certain shaders to work properly (such as projection and volumetric shaders) by allowing the camera to render the depth texture. 
 
+![](https://i.imgur.com/n4jO1nk.png)
+
 The `VRSL-LocalUIControlPanel` is the central hub where most of your interaction with the lights in the scene will reside. It has 3 purposes: Acts as an interface between the editor script and the fixtures in the scene set up initialization properties for the scene and provides default adjustment sliders for users to use to locally adjust the intensity of VRSL lights to the comfort. 
+When both buttons are pressed, your scene should look something like this!:
+
+![](https://i.imgur.com/4RZH2Mf.png)
+
+You should be all set now! Your scene is now VRSL Compatible. From here, you must choose how you wish to control your lights, either through DMX or through AudioLink. 
+
+- DMX mode allows you to control your lights using the industry-standard protocol for controlling stage lighting in real life! Along with the VRSL Grid Node, you can control your lights through a live stream via a pixel-reading method, allowing any external program that supports the protocol to control your lights in real time! 
+
+-AudioLink allows you to control your lights from the incoming music of a live stream, allowing it to flash or change colors based on the music coming from a stream or video! Use this method if you intend on controlling the lights from inside the game only as AudioLink provides a good basis for making other in-game controls!
+
+Tutorials for both are on the side under"Getting Started" or you can click them here:
+- AudioLink
+- DMX
+
