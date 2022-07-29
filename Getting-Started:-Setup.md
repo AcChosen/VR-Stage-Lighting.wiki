@@ -13,8 +13,29 @@
 - PostProcessing Stack V2 (Unity Package Manager)
 - uDesktopDuplication 1.8.0 (https://github.com/hecomi/uDesktopDuplication/releases/tag/v1.8.0)
 - AudioLink (https://github.com/llealloo/vrc-udon-audio-link) v2.7+ (Full)
-- Open Broadcast Software (or streaming software of your choice)
+- Recommended: Open Broadcast Software (or streaming software of your choice)
 - Recommended: VR Stage Lighting Grid Node (For DMX control) (https://acchosen.gumroad.com/l/xYaPu)
 - Recommended: At least one extra screen that can support 16:9 resolutions.
 
-## Project Setup
+# Initial Project Setup
+### It is recommended you install these packages in this order to avoid any possible errors that Unity might throw at you!
+
+1. Open Unity Hub and start a fresh Unity 2019.4 3D project. Save it somewhere secure!
+   - Ensure that Post Processing Stack V2 is installed in the Unity Package Manager!
+   - If you are upgrading from VRSL 1.0, make sure to backup your project and then remove any trace of VRSL 1.0 from your project, both in the files and in the scenes.
+
+2. Install the newest version of VRChat SDK3 into your project. 
+
+3. Install the newest stable release of UdonSharp. 
+
+4. Install the USharp Video Player (You can use other VRChat video players if you wish, you will just have to replace the Usharp Video Player in some of the video player prefabs.)
+
+5. Install the newest stable release of uDestkopDuplication.
+6. Install the newest stable release of AudioLink.
+7. Finally, install VRSL 2.0!
+
+You should now have everything you need for your VRSL compatible project!
+
+# Setting A Scene Up
+### Setting a scene up to be ready for VRSL 2.0 has some steps involved. However, 2.0 includes the VRSL Control Panel, so we will be using that to be doing most of our scene setup! 
+
