@@ -39,3 +39,4 @@ You should now have everything you need for your VRSL compatible project!
 # Setting A Scene Up
 ### Setting a scene up to be ready for VRSL 2.0 has some steps involved. However, 2.0 includes the VRSL Control Panel, so we will be using that to be doing most of our scene setup! 
 
+![hello](https://imgur.com/a/Cq9oGLr)
