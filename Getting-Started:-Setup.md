@@ -82,5 +82,5 @@ You should be all set now! Your scene is now VRSL Compatible. From here, you mus
 
 Tutorials for both are on the side under"Getting Started" or you can click them here:
 - [DMX](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Getting-Started:-DMX)
-- [AudioLink](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Getting-Started-(AudioLink))
+- [AudioLink](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Getting-Started:-AudioLink)
 
