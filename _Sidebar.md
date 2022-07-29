@@ -1,4 +1,4 @@
 ## Getting Started
 - [Setup](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Getting-Started:-Setup)
 - DMX
-- AudioLink
+- [AudioLink](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Getting-Started-(AudioLink))
