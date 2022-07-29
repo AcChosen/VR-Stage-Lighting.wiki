@@ -34,9 +34,14 @@
 6. Install the newest stable release of AudioLink.
 7. Finally, install VRSL 2.0!
 
-You should now have everything you need for your VRSL compatible project!
+You should now have everything you need for your VRSL-compatible project!
 
 # Setting A Scene Up
-### Setting a scene up to be ready for VRSL 2.0 has some steps involved. However, 2.0 includes the VRSL Control Panel, so we will be using that to be doing most of our scene setup! 
+### Setting a scene up to be ready for VRSL 2.0 has some steps involved. However, 2.0 includes the VRSL Control Panel, so we will be using that to be doing most of our scene setup! When you have installed everything correctly, your project should look something like this:
 
-![hello](https://imgur.com/a/Cq9oGLr)
+![](https://i.imgur.com/vMhfv4K.png)
+
+### You can check if everything works by looking at some of the example scenes located in `Assets/VR-Stage-Lighting/Example Scenes` ! The Horizontal Desktop Viewer Example Scene should look something like this!:
+
+![](https://i.imgur.com/9FCDjRU.png)
+
