@@ -1,0 +1,1 @@
+This is a guide on how to get your scene up and running to be VRSL DMX compatible!
