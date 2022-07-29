@@ -37,11 +37,34 @@
 You should now have everything you need for your VRSL-compatible project!
 
 # Setting A Scene Up
-### Setting a scene up to be ready for VRSL 2.0 has some steps involved. However, 2.0 includes the VRSL Control Panel, so we will be using that to be doing most of our scene setup! When you have installed everything correctly, your project should look something like this:
+### Setting a scene up to be ready for VRSL 2.0 has some steps involved. 
+However, 2.0 includes the VRSL Control Panel, so we will be using that to be doing most of our scene setup! When you have installed everything correctly, your project should look something like this:
 
 ![](https://i.imgur.com/vMhfv4K.png)
 
-### You can check if everything works by looking at some of the example scenes located in `Assets/VR-Stage-Lighting/Example Scenes` ! The Horizontal Desktop Viewer Example Scene should look something like this!:
+You can check if everything works by looking at some of the example scenes located in `Assets/VR-Stage-Lighting/Example Scenes` ! The Horizontal Desktop Viewer Example Scene should look something like this!:
 
 ![](https://i.imgur.com/9FCDjRU.png)
 
+Once you've confirmed everything is working, you can go ahead and start a new scene or open an existing one!
+
+## Using the VRSL Control Panel.
+To Begin, we'll start by opening up the VRSL Control Panel Editor Window. You can find that window located under VRSL>Control Panel on your upper toolbar. Shown Below.
+
+![](https://i.imgur.com/rdNbeWp.png)
+
+After opening the Control Panel, you should see a window like this:
+
+![](https://i.imgur.com/61KRrkI.png)
+
+This is the VRSL Control Panel, we'll be going through some of the more basic functions to get you started in this page of the wiki, if you want more information about what this panel can do, you can go to the official VRSL Control Panel page. 
+
+So the first thing to notice is the object field holding the default directional light in the scene. The default directional light in every new unity scene has shadows enabled, and thus has the depth texture enabled for the scene, which is required for most VRSL shaders to work properly. If you removed that light, you'll see this!:
+
+![](https://i.imgur.com/Agou9dz.png)
+
+So, what do these two buttons do? They spawn the two prefabs required for VRSL to work properly, the depth light prefab (which is just a directional light that doesn't produce any visible light), and the `VRSL-LocalUIControlPanel`. 
+
+As stated before, the depth light/directional light prefab is required for certain shaders to work properly (such as projection and volumetric shaders) by allowing the camera to render the depth texture. 
+
+The `VRSL-LocalUIControlPanel` is the central hub where most of your interaction with the lights in the scene will reside. It has 3 purposes: Acts as an interface between the editor script and the fixtures in the scene set up initialization properties for the scene and provides default adjustment sliders for users to use to locally adjust the intensity of VRSL lights to the comfort. 
