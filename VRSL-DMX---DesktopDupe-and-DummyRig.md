@@ -1,8 +1,4 @@
-# VRSL DMX - DesktopDupe and DummyRig
-
-If you are wanting to do lighting the traditional way with software
-such as grandMA2, you will want to use a “Dummy Rig” of the
-venue you are performing at.
+If you are wanting to do lighting the traditional way with software such as grandMA2, you will want to use a “Dummy Rig” of the venue you are performing at.
 
 A Dummy Rig is a unity scene with bare minimum objects to give a lighting enginneer the feeling of the venue. The light prefabs should be set up with their proper settings and positions, essentially mimicking the actual rig that would be inside of VRchat.
 
