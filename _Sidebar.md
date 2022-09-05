@@ -2,3 +2,9 @@
 - [Setup](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Getting-Started:-Setup)
 - [DMX](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Getting-Started:-DMX)
 - [AudioLink](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Getting-Started:-AudioLink)
+
+## VRSL DMX
+- [Start Here](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Start-Here)
+- [DesktopDupe and DummyRig](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-DesktopDupe-and-DummyRig)
+- [Your First Stream](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Your-First-Stream)
+- [Lighting Your World \[WIP\]](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Lighting-Your-World-%5BWIP%5D)
