@@ -1,5 +1,3 @@
-# VRSL DMX - Your First Stream
-
 This guide will show you how to set up streaming VRSL DMX into VRChat.
 
 ## Untrusted Links
