@@ -1,0 +1,54 @@
+# VRSL DMX - Start Here
+
+This document is to provide a brief overview of what VRSL does, how, and why. From there you can decide what you need to do to start using it.
+
+A DMX Pipeline using VRSL will look something like this.
+
+![flowchart](https://user-images.githubusercontent.com/107726700/188502306-4b87520f-e5d4-45e0-b3db-dff8ae589f63.png)
+
+There are a few ways to subvert this pipeline for more complex / dedicated solutions, and some will be covered elsewhere on this wiki. For the most part though, what you do will very closesly resemble this chart.
+
+## DMX via Video
+
+What powers VRSL is the ability to transmit DMX data contained within a video stream. It is done this way as it is the best way to achieve the following goals:
+
+1. Having all players within their own instances of a world be synced.
+2. Allowing a given world to display data that any given user wishes.
+3. Allowing for live performances.
+
+This method is the best because:
+
+1. Just by using a VRChat video player, all of the syncing work is handled.
+2. Video players of this nature can also accept streams, which allows for live performances to be possible.
+3. As VRSL's fixtures are GPU based, DMX data recieved like this can be instantly sampled into GPU data and thus never leave the GPU for the entirety of its processing. This results in entirely hardware-accelerated computation with nearly unrivaled performance.
+
+## Documentation Table of Contents
+
+As mentioned earlier, there is much flexibility in how to use VRSL.
+This section will outline where to go depending on what you want to know about.
+
+All of these require a VRSL-Compatible Unity Project.
+
+---
+
+The VRSL Gridnode is an Artnet compatible device designed to make converting DMX into the DMX via Video form simple.
+
+To learn how to setup the VRSL Gridnode, see: `VRSL DMX - Making DMX and Using the Gridnode`
+
+---
+
+For starting out or programming a show, you are not required to run a stream to use VRSL. This is because uDesktopDuplication can be used to treat a live capture of one of your computer monitors as the incoming feed for VRSL.
+
+For detailed setup of this see: `VRSL DMX - DesktopDupe and DummyRig`
+
+---
+
+Once you have prepared your show, to show it to others all you have to do is stream your video.
+
+For more information about streaming and minimizing latency, see: `VRSL - Your First Stream`
+
+---
+
+Another part of VRSL designed for ease-of-use is the process of setting up your world to support VRSL fixture control.
+
+For more details about doing so, see: `VRSL DMX - Lighting Your World`
