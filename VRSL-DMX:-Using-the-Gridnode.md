@@ -23,14 +23,12 @@ The Grid node will show up in Artnet compatible software and hardware as a prope
 
 The channels of the grid start from the bottom left corner (channel 1) counting up as you move right, starting a new row every 26 channels.
 
-## The DMX Form
+## DMX Form Factor
 
-The form factor of DMX data within a video can be placed on the bottom of the video or on the side of the video.
-The horizontal orientation allows for more universes, however, and thus is more commonly used.
+The form factor of DMX data within a video can be **Horizontal** (placed on the bottom of the video) or **Vertical** (on the side of the video).
+The vertical orientation suits venues which prefer square UV mappings. The horizontal orientation suits venues which prefer rectilinear UV mappings, and allows for more universes.
 
-The horizontal orientation features a grid of 120 x 13 channels. (1560 Channels)
-
-The vertical orientation features a grid of 13 x 67 channels. (871 Channels)
+The horizontal orientation features a grid of 120 x 13 channels. (1560 Channels). The vertical orientation features a grid of 13 x 67 channels. (871 Channels).
 
 This may seem odd, as a standard HD feed has far, *far* more pixels.
 The reason this is done is to mitigate the unpredictable effects of video compression and transmission error.
