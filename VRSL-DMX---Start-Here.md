@@ -1,5 +1,3 @@
-# VRSL DMX - Start Here
-
 This document is to provide a brief overview of what VRSL does, how, and why. From there you can decide what you need to do to start using it.
 
 A DMX Pipeline using VRSL will look something like this.
