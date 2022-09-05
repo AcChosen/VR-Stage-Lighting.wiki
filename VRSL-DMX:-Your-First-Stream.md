@@ -20,11 +20,11 @@ It is recommended to set your output settings (not your canvas settings) to 720p
 
 ### 3. Choose your streaming service
 
-| Service | Pros | Cons |
+| **Service** | **Pros** | **Cons** |
 | ----------- | ----------- | ----------- |
-| Twitch      | <ul><li>People can donate to the stream</li><li>Free to use</li></ul> | <ul><li>Weird bitrate limitations</li><li>Poor and inconsistent audio quality</li><li>Very high latency</li></ul> |
-| Youtube   | Same as above        | Same as above |
-| VRCDN | <ul><li>Consistent bitrate</li><li>Very high quality audio</li><li>Extremely low latency</li><li>Inexpensive</li></ul> | <ul><li>Not free </li><li>Private so random people can't donate to you.</li></ul> |
+| **Twitch** | <ul><li>People can donate to the stream</li><li>Free to use</li></ul> | <ul><li>Weird bitrate limitations</li><li>Poor and inconsistent audio quality</li><li>Very high latency</li></ul> |
+| **Youtube** | Same as above | Same as above |
+| [VRCDN](https://vrcdn.live/) | <ul><li>Consistent bitrate</li><li>Very high quality audio</li><li>Extremely low latency</li><li>Inexpensive</li></ul> | <ul><li>Not free </li><li>Private so random people can't donate to you.</li></ul> |
 
 We strongly recommend VRCDN. Its only 3$ a month, and a very good deal if you intend to run a lot of events in VRChat or other VR Platforms.
 The consistent bitrate is also very valuable, as it minimizes the amount of noise VRSL has to deal with from compression.
