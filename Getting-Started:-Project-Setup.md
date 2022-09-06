@@ -14,7 +14,7 @@ First things first, we'll list the requirements that you need to get started so 
 - PostProcessing Stack V2 (Unity Package Manager)
 - [uDesktopDuplication 1.8.0](https://github.com/hecomi/uDesktopDuplication/releases/tag/v1.8.0)
 - [AudioLink v2.7+ (Full)](https://github.com/llealloo/vrc-udon-audio-link) 
-- Recommended: Open Broadcast Software (or streaming software of your choice)
+- Recommended: [Open Broadcast Software](https://obsproject.com/download) (or streaming software of your choice)
 - Recommended: [VRSL Grid Node](https://acchosen.gumroad.com/l/xYaPu) (For DMX control) 
 - Recommended: At least one extra screen that can support 16:9 resolutions.
 
