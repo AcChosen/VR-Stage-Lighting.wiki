@@ -25,7 +25,7 @@ This method is the best because:
 As mentioned earlier, there is much flexibility in how to use VRSL.
 This section will outline where to go depending on what you want to know about.
 
-All of these require [**a VRSL-Compatible Unity Project**](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Getting-Started:-Setup) and the [**VRSL Artnet Gridnode**](https://acchosen.gumroad.com/l/xYaPu).
+All of these require a [**VRSL-Compatible Unity Project**](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Getting-Started:-Setup) and the [**VRSL Artnet Gridnode**](https://acchosen.gumroad.com/l/xYaPu).
 
 ---
 
