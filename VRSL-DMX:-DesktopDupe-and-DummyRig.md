@@ -4,7 +4,7 @@ A Dummy Rig is a unity scene with bare minimum objects to give a lighting enginn
 
 This Dummy Rig allows lighting engineers to see what the lights would look like in VRChat in real time. The Dummy Rig should be provided to engineers by the venue owner via a Unity Package File.
 
-More info about making Dummy Rigs is available in `VRSL - Building Your World.md`.
+More info about making Dummy Rigs is available in [VRSL DMX: Lighting Your World](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Lighting-Your-World-%5BWIP%5D).
 
 ## Using a Dummy Rig
 
