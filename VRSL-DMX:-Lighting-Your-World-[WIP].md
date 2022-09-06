@@ -2,10 +2,26 @@ This guide will help you set up light fixtures in your VRChat world, and making 
 
 ## Adding DMX Fixture Prefabs
 
-### 1. Open the VRSL Control Panel
+Once you have VRSL installed in your project (see [this page](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Getting-Started:-Setup) on how to do so), you can begin placing the DMX Fixtures using the prefabs provided by the VRSL Control Panel
 
-### 2. Select the prefab to add
+### 1. Open the Prefabs Menu in the VRSL Control Panel
 
+Open the VRSL Control Panel and expand the `Show Opeions` dropdown.
+![image](https://user-images.githubusercontent.com/107726700/188646057-d09d7804-2873-4fbb-ba58-35a64999f00f.png)
+
+Expand the `Show DMX Prefab Spawn Buttons` dropdown.
+![image](https://user-images.githubusercontent.com/107726700/188646311-2fdd409f-0cf1-439e-84a3-6c42888c11bc.png)
+
+This menu contains every prefab you'll need to spawn. Lets go over each one.
+![image](https://user-images.githubusercontent.com/107726700/188646859-11c8026d-b12e-4f8d-a825-d4d643d2b071.png)
+
+The DMX Reader Screens prefabs are the entry points for the video feed into Unity.
+(USharp Video Player) utilizes a video player, and is to go in the uploaded version of the VRChat world.
+(Desktop to Editor) utilizes uDesktopDuplication, and is to go in the Dummy Rig of your VRChat world.
+
+### 2. Select your DMX Reader Screen form factor
+
+The DMX Reader Screen must be the first prefab that is placed. This is because there are separate prefabs of each fixture depending on which Reader Screen form factor for optimization reasons. 
 ### 3. Place the prefab
 
 ### 4. Patch the fixtures
