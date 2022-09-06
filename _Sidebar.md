@@ -10,3 +10,6 @@
 - [DesktopDupe and DummyRig](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-DesktopDupe-and-DummyRig)
 - [Your First Stream](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Your-First-Stream)
 - [Lighting Your World \[WIP\]](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Lighting-Your-World-%5BWIP%5D)
+
+## Appendix
+- [DMX](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Appendix:-DMX)
