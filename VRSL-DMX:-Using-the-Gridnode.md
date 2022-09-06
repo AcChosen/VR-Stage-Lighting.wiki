@@ -1,4 +1,4 @@
-This guide will outline how using the VRSL Artnet Gridnode.
+This guide will outline how using the [VRSL Artnet Gridnode](https://acchosen.gumroad.com/l/xYaPu).
 
 ## What is the Gridnode?
 
