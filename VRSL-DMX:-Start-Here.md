@@ -25,11 +25,13 @@ This method is the best because:
 As mentioned earlier, there is much flexibility in how to use VRSL.
 This section will outline where to go depending on what you want to know about.
 
-All of these require a VRSL-Compatible Unity Project.
+All of these require **a VRSL-Compatible Unity Project** and the [**VRSL Artnet Gridnode**](https://acchosen.gumroad.com/l/xYaPu).
 
 ---
 
-The VRSL Gridnode is an Artnet compatible device designed to make converting DMX into the DMX via Video form simple.
+The VRSL Gridnode is an Artnet compatible device used to convert Artnet DMX into the DMX via Video used by VRSL. 
+
+It is required for VRSL's use, and can be acquired [here](https://acchosen.gumroad.com/l/xYaPu).
 
 To learn how to setup the VRSL Gridnode, see: `VRSL DMX - Making DMX and Using the Gridnode`
 
