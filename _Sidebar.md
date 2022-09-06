@@ -1,5 +1,5 @@
 ## Getting Started
-- [Setup](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Getting-Started:-Setup)
+- [Project Setup](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Getting-Started:-Project-Setup)
 
 ## VRSL AudioLink
 - [Getting Started](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Getting-Started:-AudioLink)
