@@ -4,35 +4,64 @@ This guide will help you set up light fixtures in your VRChat world, and making 
 
 Once you have VRSL installed in your project (see [this page](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Getting-Started:-Setup) on how to do so), you can begin placing the DMX Fixtures using the prefabs provided by the VRSL Control Panel
 
-### 1. Open the Prefabs Menu in the VRSL Control Panel
+### 0. Decide on your venue's DMX form factor.
 
-Open the VRSL Control Panel and expand the `Show Opeions` dropdown.
+Before we can place fixtures, we must decide the DMX form factor for our venue. 
+This is because there are separate prefabs of each fixture depending on form factor for optimization reasons.
+VRSL will automatically place the correct fixtures for the form factor selected, so it's easiest to decide this first.
+This decision is not permanent, but changing means having to replace all the prefabs.
+
+#### Vertical
+The vertical form factor will be placed at the right of a 16:9 video. It supports ~1.7 Universes (871 Channels). The vertical orientation suits venues which prefer square UV mappings.
+
+#### Horizontal
+The horizontal form factor will be placed at the bottom of a 16:9 video. It supports ~3 Universes (1560 Channels). The horizontal orientation suits venues which prefer rectilinear UV mappings. It also provides more channels.
+
+#### Legacy
+The legacy form factor is used by venues made with previous versions of VRSL and included for compatibility. If creating a new venue, you should not use this.
+
+### 1. Set the DMX form factor
+
+To set this value, open the VRSL Control Panel and change the `DMX Grid Mode` option.
+
+![image](https://user-images.githubusercontent.com/107726700/188656657-7a00af29-d5f8-4c7c-97d4-8bf8fc9bfeed.png)
+
+Now we can begin placing prefabs.
+
+### 2. Place the DMX fixture prefabs in the world.
+
+In the VRSL Control Panel, expand the `Show Options` dropdown.
+
 ![image](https://user-images.githubusercontent.com/107726700/188646057-d09d7804-2873-4fbb-ba58-35a64999f00f.png)
 
 Expand the `Show DMX Prefab Spawn Buttons` dropdown.
+
 ![image](https://user-images.githubusercontent.com/107726700/188646311-2fdd409f-0cf1-439e-84a3-6c42888c11bc.png)
 
-This menu contains every prefab you'll need to spawn. Lets go over each one.
+This menu contains every prefab you'll need to spawn.
+
 ![image](https://user-images.githubusercontent.com/107726700/188646859-11c8026d-b12e-4f8d-a825-d4d643d2b071.png)
 
-The DMX Reader Screens prefabs are the entry points for the video feed into Unity.
-(USharp Video Player) utilizes a video player, and is to go in the uploaded version of the VRChat world.
-(Desktop to Editor) utilizes uDesktopDuplication, and is to go in the Dummy Rig of your VRChat world.
+The DMX Reader Screens are the entry points for the video feed into Unity.
 
-### 2. Select your DMX Reader Screen form factor
+- (USharp Video Player) utilizes a video player, and is to go in the uploaded version of the VRChat world.
+- (Desktop to Editor) utilizes uDesktopDuplication, and is to go in the [Dummy Rig](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Lighting-Your-World-%5BWIP%5D#making-a-dummy-rig) of your VRChat world.
 
-The DMX Reader Screen must be the first prefab that is placed. This is because there are separate prefabs of each fixture depending on which Reader Screen form factor for optimization reasons. 
-### 3. Place the prefab
+The Fixture Prefabs buttons will spawn a prefab according to the current DMX Grid Mode setting.
 
-### 4. Patch the fixtures
+The `Use Old 13 Channel Lights` option is again for compatibility and should not be used by new venues.
 
-**Due to the limitations of universe count in the Gridnode, it is highly recommended to be efficient with how you map your fixtures whenever possible.**
+You are now ready to populate your world with DMX Fixtures. Remember that the amount you can place **is not infinite!** For every fixture you place, you must have room to patch it.
+
+### 3. Patching the fixtures
+
+**Due to the limited universe count of VRSL, it is highly recommended to be efficient with how you map your fixtures whenever possible.**
 **Using the `Invert Pan` and `Invert Tilt` functionalities to create mirrored setups are one of the best ways to minimize the number of unique fixtures needed.**
 
 ## Making a Dummy Rig
 
 If making a Dummy Rig, remember that it only needs the fixtures and fake props made from cubes or other simple geometry in the original world, with similar lighting and post processing so that
 the lighting engineers have an idea of how the lighting is set up.
-Also ensure that you export your Dummy Rig as a separate scene ina unity package file and can be easily accessible to your venue performers.
+Also ensure that you export your Dummy Rig as a separate scene in a unity package file and can be easily accessible to your venue performers.
 
 Replace your Video Player prefab with the `VRSL-DMX-uDesktopDuplicationReader` prefab from `Assets/VRStageLighting/Prefabs/Other`.
