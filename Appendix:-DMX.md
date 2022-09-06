@@ -1,0 +1,1 @@
+This page provides information and definitions about DMX for users who want to use it for VRSL but are unfamiliar.
