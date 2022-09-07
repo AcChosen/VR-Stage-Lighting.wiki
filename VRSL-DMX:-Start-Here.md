@@ -2,7 +2,7 @@ This document is to provide a brief overview of what VRSL does, how, and why. Fr
 
 A DMX Pipeline using VRSL will look something like this.
 
-![flowchart](https://user-images.githubusercontent.com/107726700/188502306-4b87520f-e5d4-45e0-b3db-dff8ae589f63.png)
+![image](https://user-images.githubusercontent.com/107726700/188885160-ce563e33-4243-4b1e-8a9a-a2b0b9e13083.png)
 
 There are a few ways to subvert this pipeline for more complex / dedicated solutions, and some will be covered elsewhere on this wiki. For the most part though, what you do will very closesly resemble this chart.
 
