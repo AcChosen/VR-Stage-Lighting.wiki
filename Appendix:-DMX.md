@@ -32,7 +32,7 @@ We can find fixtures with more channels when we add capability for color. Strobe
 
 Here, we have separate control values for the `Red`, `Green`, and `Blue` light. We also have `Strobe` which basically toggles the light between off and its other current settings. Put another way, a light fixture with `Strobe` enabled, but `Dimmer` disabled, will not be on.
 
-# Moving Heads
+## Moving Heads
 
 Moving from 5 channels to 13 channels is a big step up, and rightfully so! A **Moving Head**, a light fixture with the capability to change where its pointed, has much more capabilities than the simpler lights we've seen.
 
@@ -59,6 +59,8 @@ GOBOs can be static, but they can also be made to spin using the `GOBO Spin Spee
 
 The final feature is the `Mover Speed` channel, also called **Smoothing Strength**. This is a parameter only found in VRSL Fixtures which serves to provide smoothing between Pan and Tilt values in the event of inconsistent refresh rate or other signal degradation.
 
-# Lasers
+## Lasers
 
 Then there's also lasers but idk about those yet.
+
+# Patching
