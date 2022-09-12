@@ -2,7 +2,7 @@ This guide will show you how to set up streaming VRSL DMX into VRChat.
 
 ## Untrusted Links
 
-It's worth noting that a video player will not necessarily play any link. In VRChat, media links from websites that are not within [VRChat's service whitelist](https://docs.vrchat.com/docs/www-whitelist#whitelisted-services) **will not play** unless **the viewers** have the "Allow Untrusted URLs" option checked in their settings. Many won't, so unless for a *very* specific reason, just use one of the services listed below.
+A video player will not necessarily play any link. In VRChat, media links from websites that are not within [VRChat's service whitelist](https://docs.vrchat.com/docs/www-whitelist#whitelisted-services) **will not play** unless **the viewers** have the "Allow Untrusted URLs" option checked in their settings. Many won't, so unless for a *very* specific reason, just use one of the services listed below.
 
 ## Streaming Instructions
 
