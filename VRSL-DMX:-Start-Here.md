@@ -33,22 +33,22 @@ The VRSL Gridnode is an Artnet compatible device used to convert Artnet DMX into
 
 It is required for VRSL's use, and can be acquired [here](https://acchosen.gumroad.com/l/xYaPu).
 
-To learn how to setup the VRSL Gridnode, see: [`Using the Gridnode`](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Using-the-Gridnode)
+To learn how to setup the VRSL Gridnode, see: [`VRSL DMX: Using the Gridnode`](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Using-the-Gridnode)
 
 ---
 
 For starting out or programming a show, you are not required to run a stream to use VRSL. This is because uDesktopDuplication can be used to treat a live capture of one of your computer monitors as the incoming feed for VRSL.
 
-For detailed setup of this see: [`DesktopDupe and DummyRig`](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-DesktopDupe-and-DummyRig)
+For detailed setup of this see: [`VRSL DMX: DesktopDupe and DummyRig`](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-DesktopDupe-and-DummyRig)
 
 ---
 
 Once you have prepared your show, to show it to others all you have to do is stream your video.
 
-For more information about streaming and minimizing latency, see: [`Your First Stream`](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Your-First-Stream)
+For more information about streaming and minimizing latency, see: [`VRSL DMX: Your First Stream`](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Your-First-Stream)
 
 ---
 
 Another part of VRSL designed for ease-of-use is the process of setting up your world to support VRSL fixture control.
 
-For more details about doing so, see: [`Lighting Your World`](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Lighting-Your-World-%5BWIP%5D)
+For more details about doing so, see: [`VRSL DMX: Lighting Your World`](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Lighting-Your-World-%5BWIP%5D)
