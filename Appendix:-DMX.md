@@ -64,3 +64,30 @@ The final feature is the `Mover Speed` channel, also called **Smoothing Strength
 Then there's also lasers but idk about those yet.
 
 # Patching
+
+Once all the light fixtures have been placed at a venue, the final step before they can be used is that the fixtures must be **patched**. Patching is the processes of defining a fixture in address space, but more sense can be made with an analogy to a queue line.
+
+![image](https://user-images.githubusercontent.com/107726700/189751254-655a470f-8679-4bfe-9bb9-08e659d3e3c5.png)
+
+The nature of a DMX signal is the values for all 512 channels being broadcast sequentially. For a light to respond to a DMX signal, it must be instructed as to which of these values correspond to it, otherwise known as it's **address**.
+
+![image](https://user-images.githubusercontent.com/107726700/189758653-279accbb-5255-497b-87db-923a12b99a52.png)
+
+Pictured here is a 5-Channel fixture and its address: `Ch54`. 
+
+What we define as its address refers to the **first** channel that it will read. As this is a 5-Channel fixture, the four channels after Channel 54 are also used by the light. 
+
+Note the word choice "used", and not "reserved". Any fixture on a DMX network can read any address. It is possible due to human error or other reasons that the addresses of two light fixtures overlap.
+
+![patchconflict](https://user-images.githubusercontent.com/107726700/189764188-2468a370-e0e5-447b-a248-6f708b240d6f.gif)
+
+This is called a **patch conflict**, and as you can see, both lights are now no longer able to be controlled meaningfully.
+
+There is a situation, though, in which we *can* use an overlap in a purposeful way: if there are two light fixtures which we know will always use the same values, and are the same channel count.
+
+![image](https://user-images.githubusercontent.com/107726700/189758857-c568d53a-2450-4ea2-b633-510f3325f5a2.png)
+
+This should be done whenever possible because channels in our address space are not an unlimited resource, and efficient addressing means we can have more fixtures out of the same size address space.
+
+Once addresses are assigned to fixtures, the same addresses and fixture definitions for your fixtures must be defined within your DMX software. Doing so will not be covered as it varies between software, and any software worth your time should have patching be an easy process.
+
