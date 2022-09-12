@@ -13,3 +13,4 @@
 
 ## Appendix
 - [DMX](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Appendix:-DMX)
+- [Fixture Definitions](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Appendix:-Fixture-Definitions)
