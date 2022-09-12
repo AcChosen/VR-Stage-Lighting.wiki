@@ -9,7 +9,7 @@ Once you have VRSL installed in your project (see [this page](https://github.com
 Before we can place fixtures, we must decide the DMX form factor for our venue. 
 This is because there are separate prefabs of each fixture depending on form factor for optimization reasons.
 VRSL will automatically place the correct fixtures for the form factor selected, so it's easiest to decide this first.
-This decision is not permanent, but changing means having to replace all the prefabs.
+This decision is not permanent.
 
 #### Vertical
 The vertical form factor will be placed at the right of a 16:9 video. It supports ~1.7 Universes (871 Channels). The vertical orientation suits venues which prefer square UV mappings.
