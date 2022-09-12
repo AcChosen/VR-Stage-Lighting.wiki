@@ -42,7 +42,7 @@ There's a lot to unpack!
 
 Firstly, `Pan` and `Tilt` are rather intuitively what's used to provide a light with the desired rotation, but what's `Pan Fine` and `Tilt Fine`?
 
-Well as said before, the value range of a DMX channel is 0 to 255. 
+Well, as said before, the value range of a DMX channel is 0 to 255. 
 
 If we use that value as an angle by treating 0 as 0° and 255 as 360°, 1 would be ~1.4°. In other words 1.4° is the smallest movement we can tell a light about. That's a little limiting, and especially problematic if we'd like to do a slow movement over a long amount of time.
 
@@ -69,7 +69,7 @@ Once all the light fixtures have been placed at a venue, the final step before t
 
 ![image](https://user-images.githubusercontent.com/107726700/189751254-655a470f-8679-4bfe-9bb9-08e659d3e3c5.png)
 
-The nature of a DMX signal is the values for all 512 channels being broadcast sequentially. For a light to respond to a DMX signal, it must be instructed as to which of these values correspond to it, otherwise known as it's **address**.
+The nature of a DMX signal is the values for all 512 channels being broadcast sequentially. For a light to respond to a DMX signal, it must be instructed as to which of these values correspond to it, otherwise known as its **address**.
 
 ![image](https://user-images.githubusercontent.com/107726700/189758653-279accbb-5255-497b-87db-923a12b99a52.png)
 
@@ -89,5 +89,5 @@ There is a situation, though, in which we *can* use an overlap in a purposeful w
 
 This should be done whenever possible because channels in our address space are not an unlimited resource, and efficient addressing means we can have more fixtures out of the same size address space.
 
-Once addresses are assigned to fixtures, the same addresses and fixture definitions for your fixtures must be defined within your DMX software. Doing so will not be covered as it varies between software, and any software worth your time should have patching be an easy process.
+Once addresses are assigned to fixtures, the same addresses and fixture definitions for your fixtures must be defined within your DMX software. Doing so will not be covered as it varies between software, and any software worth your time should make doing so an easy process.
 
