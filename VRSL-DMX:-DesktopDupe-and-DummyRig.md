@@ -36,7 +36,7 @@ If the full grid isn’t showing, set the capture method to this:
 
 If needed, resize the grid to fit the entire height of the scene. The resolution of the grid is 208 x 1080px, so ensure that the ratio of the scaling isn’t changed (I.E. the width and height must scale evenly.) No scaling should be required if the scene is already 1920x1080, however, the screen the grid is running on could influence the size OBS detects from the source.
 
-(*NOTE*: Due to limitations, the grid will pause updates while minimized, so ensure that the grid is not minimized. The grid can work while behind another window however.) Add the source all the way to the right side of the scene as shown above.
+(*NOTE*: Due to limitations, the grid will pause updates while minimized, so ensure that the grid is not minimized. The grid can work while behind another window however.) Add the source in the correct position for your dummy rig's DMX form factor.
 
 Lock the source and ensure any other sources place go under the node's source so it is not blocked.
 Bring the scene into full screen preview on a separate monitor.
