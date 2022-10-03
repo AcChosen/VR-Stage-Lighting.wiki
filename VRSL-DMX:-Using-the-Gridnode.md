@@ -71,6 +71,10 @@ Place a dmxOutCHOP, and set the `Interface` parameter to `Art-Net`.
 
 For more information on the dmxOutCHOP, see it's [help page](https://docs.derivative.ca/index.php?title=DMX_Out_CHOP).
 
+### Resolume
+
+See [this page](https://resolume.com/support/en/dmx)
+
 ## Debug Mode
 
 An optional debug mode to read the console output is available. Just run
