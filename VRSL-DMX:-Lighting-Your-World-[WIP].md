@@ -2,7 +2,7 @@ This guide will help you set up light fixtures in your VRChat world, and making 
 
 ## Adding DMX Fixture Prefabs
 
-Once you have VRSL installed in your project (see [this page](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Getting-Started:-Setup) on how to do so), you can begin placing the DMX Fixtures using the prefabs provided by the VRSL Control Panel
+Once you have VRSL installed in your project (see [this page](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Getting-Started:-Project-Setup) on how to do so), you can begin placing the DMX Fixtures using the prefabs provided by the VRSL Control Panel
 
 ### 0. Decide on your venue's DMX form factor.
 
