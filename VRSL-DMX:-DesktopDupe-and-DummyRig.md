@@ -1,10 +1,7 @@
-If you are wanting to do lighting the traditional way with software such as grandMA2, you will want to use a “Dummy Rig” of the venue you are performing at.
+If you are wanting to do lighting the traditional way with software such as grandMA2, you will want to use a “Dummy Rig” of the venue you are performing at. 
+#### Ask the venue owner for this, or see if it is publicly available!
 
-A Dummy Rig is a unity scene with bare minimum objects to give a lighting enginneer the feeling of the venue. The light prefabs should be set up with their proper settings and positions, essentially mimicking the actual rig that would be inside of VRchat.
-
-This Dummy Rig allows lighting engineers to see what the lights would look like in VRChat in real time. The Dummy Rig should be provided to engineers by the venue owner via a Unity Package File.
-
-More info about making Dummy Rigs is available in [VRSL DMX: Lighting Your World](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Lighting-Your-World-%5BWIP%5D).
+More info about making a Dummy Rig for your venue is available in [VRSL DMX: Lighting Your World](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Lighting-Your-World-%5BWIP%5D).
 
 ## Using a Dummy Rig
 
