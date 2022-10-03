@@ -55,13 +55,29 @@ You are now ready to populate your world with DMX Fixtures. Remember that the am
 
 ### 3. Patching the fixtures
 
+The final step before the lights are ready is patching. 
+
+#### If you are unfamiliar with DMX, you can read about patching in the [DMX appendix entry](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Appendix:-DMX).
+
+To patch a fixture with VRSL, select the prefab so you can see the `VRSL Stage Lighting_DMX` Script.
+
+![image](https://user-images.githubusercontent.com/107726700/193655198-9ed3501a-a6d8-4185-941a-a6857e19d5c0.png)
+
+Here, you can edit the `DMX Channel` and `Universe` fields to designate the lights address.
+
+Once your fixtures are patched, they can be now be controlled by sending a video to the DMX video screen!
+
 **Due to the limited universe count of VRSL, it is highly recommended to be efficient with how you map your fixtures whenever possible.**
 **Using the `Invert Pan` and `Invert Tilt` functionalities to create mirrored setups are one of the best ways to minimize the number of unique fixtures needed.**
 
 ## Making a Dummy Rig
 
-If making a Dummy Rig, remember that it only needs the fixtures and fake props made from cubes or other simple geometry in the original world, with similar lighting and post processing so that
-the lighting engineers have an idea of how the lighting is set up.
-Also ensure that you export your Dummy Rig as a separate scene in a unity package file and can be easily accessible to your venue performers.
+A Dummy Rig is a unity scene with bare minimum objects to give a lighting engineer the feeling of the venue. The light prefabs should be set up with their proper settings and positions, essentially mimicking the actual rig that would be inside of VRChat.
 
-Replace your Video Player prefab with the `VRSL-DMX-uDesktopDuplicationReader` prefab from `Assets/VRStageLighting/Prefabs/Other`.
+This Dummy Rig allows lighting engineers to see what the lights would look like in VRChat in real time. The Dummy Rig should be provided to engineers by the venue owner via a Unity Package File.
+
+If making a Dummy Rig, remember that it only needs the fixtures and fake props made from cubes or other simple geometry in the original world, with similar lighting and post processing so that the lighting engineers have an idea of how the lighting is set up.
+
+Be sure to replace your Video Player prefab with the `VRSL-DMX-uDesktopDuplicationReader` prefab from `Assets/VRStageLighting/Prefabs/Other`.
+
+Finally, export your Dummy Rig as a separate scene in a unity package file and can be easily accessible to your venue performers.
