@@ -62,10 +62,13 @@ If you are having trouble getting connected, please refer to the documentation p
 
 ### TouchDesigner
 
-![dmxOutCHOP](https://user-images.githubusercontent.com/107726700/188504897-2a60d8f2-972d-4e23-b651-a0d52e2308f1.png)
+![dmxOutCHOP](https://user-images.githubusercontent.com/107726700/193652159-c5a7f56c-8f79-42b9-82dc-df16dfd31c54.png)
 
 Touchdesigner offers the dmxOutCHOP to send DMX data over network.
 Place a dmxOutCHOP, and set the `Interface` parameter to `Art-Net`.
+
+#### Note: When making your routing table, ensure your universes column is zero indexed.
+
 For more information on the dmxOutCHOP, see it's [help page](https://docs.derivative.ca/index.php?title=DMX_Out_CHOP).
 
 ## Debug Mode
