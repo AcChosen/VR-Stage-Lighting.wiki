@@ -69,7 +69,7 @@ Once all the light fixtures have been placed at a venue, the final step before t
 
 ![image](https://user-images.githubusercontent.com/107726700/189751254-655a470f-8679-4bfe-9bb9-08e659d3e3c5.png)
 
-The nature of a DMX signal is the values for all 512 channels being broadcast sequentially. For a light to respond to a DMX signal, it must be instructed as to which of these values correspond to it, otherwise known as its **address**.
+The makeup of a DMX signal is the values of all 512 channels being broadcast sequentially. For a light to respond to a DMX signal, it must be instructed as to which of these values correspond to it, otherwise known as its **address**.
 
 ![image](https://user-images.githubusercontent.com/107726700/189758653-279accbb-5255-497b-87db-923a12b99a52.png)
 
