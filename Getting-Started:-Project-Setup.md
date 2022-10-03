@@ -20,6 +20,8 @@ First things first, we'll list the requirements that you need to get started so 
 
 # Initial Project Setup
 ### It is recommended you install these packages in this order to avoid any possible errors that Unity might throw at you!
+#### Note that Unity may still report errors during installation. Don't panic! 
+#### Install everything as instructed below, then click `Clear` in the console. Only then if there are still errors, retry or ask for help.
 
 1. Open Unity Hub and start a fresh Unity 2019.4 3D project. Save it somewhere secure!
    - Ensure that Post Processing Stack V2 is installed in the Unity Package Manager!
@@ -43,7 +45,7 @@ However, 2.0 includes the VRSL Control Panel, so we will be using that to be doi
 
 ![](https://i.imgur.com/vMhfv4K.png)
 
-You can check if everything works by looking at some of the example scenes located in `Assets/VR-Stage-Lighting/Example Scenes` ! The Horizontal Desktop Viewer Example Scene should look something like this!:
+You can check if everything works by looking at some of the example scenes located in `Assets/VR-Stage-Lighting/Example Scenes`. The Horizontal Desktop Viewer Example Scene (the first one in the folder) should look something like this:
 
 ![](https://i.imgur.com/9FCDjRU.png)
 
@@ -60,7 +62,7 @@ After opening the Control Panel, you should see a window like this:
 
 This is the VRSL Control Panel, we'll be going through some of the more basic functions to get you started in this page of the wiki, if you want more information about what this panel can do, you can go to the official VRSL Control Panel page. 
 
-So the first thing to notice is the object field holding the default directional light in the scene. The default directional light in every new unity scene has shadows enabled, and thus has the depth texture enabled for the scene, which is required for most VRSL shaders to work properly. If you removed that light, you'll see this!:
+So the first thing to notice is the object field holding the default directional light in the scene. The default directional light in every new unity scene has shadows enabled, and thus has the depth texture enabled for the scene, which is required for most VRSL shaders to work properly. If you removed that light, you'll see this:
 
 ![](https://i.imgur.com/Agou9dz.png)
 
@@ -70,8 +72,8 @@ As stated before, the depth light/directional light prefab is required for certa
 
 ![](https://i.imgur.com/n4jO1nk.png)
 
-The `VRSL-LocalUIControlPanel` is the central hub where most of your interaction with the lights in the scene will reside. It has 3 purposes: Acts as an interface between the editor script and the fixtures in the scene set up initialization properties for the scene and provides default adjustment sliders for users to use to locally adjust the intensity of VRSL lights to the comfort. 
-When both buttons are pressed, your scene should look something like this!:
+The `VRSL-LocalUIControlPanel` is the central hub where most of your interaction with the lights in the scene will reside. It has 3 purposes: Acts as an interface between the editor script and the fixtures in the scene set up initialization properties for the scene and provides default adjustment sliders for users to use to locally adjust the intensity of VRSL lights to their comfort. 
+When both buttons are pressed, your scene should look something like this:
 
 ![](https://i.imgur.com/4RZH2Mf.png)
 
@@ -81,7 +83,8 @@ You should be all set now! Your scene is now VRSL Compatible. From here, you mus
 
 - AudioLink allows you to control your lights from the incoming music of a live stream, allowing it to flash or change colors based on the music coming from a stream or video! Use this method if you intend on controlling the lights from inside the game only as AudioLink provides a good basis for making other in-game controls!
 
-Tutorials for both are on the side under"Getting Started" or you can click them here:
-- [DMX](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Getting-Started:-DMX)
+Tutorials for both are on the side under "Getting Started" or you can click them here:
 - [AudioLink](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Getting-Started:-AudioLink)
+- [DMX](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Start-Here)
+
 
