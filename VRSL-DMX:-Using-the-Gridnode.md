@@ -41,8 +41,27 @@ Currently, the DMX pixel grid is in mono form.
 This section explains how to get the gridnode connected to most major DMX softwares.
 
 ### QLC+
+QLC+ has a few default ArtNet options in the Inputs/Outputs menu.
+By default the Grid Node should be set to the IP address `localhost` which is the same as 127.0.0.1,
+which should be at the top of the Input/Outputs mapping panels.
 
-(Someone please do this section!)
+![QLC+ Inputs/Outputs Mapping Menu](https://media.discordapp.net/attachments/992222498982723724/1026701407480451072/unknown.png)
+
+To enable the output, simply check the Output box to the right of the IP Address.
+If you can't see any checkboxes, then drag the center division bar over to the left by holding left click
+and dragging on the area between the Universes and Mapping panels.
+
+Once the Output box is checked, open the Grid Node and start it if you haven't already. 
+
+Add a fixture definition and move some sliders in the Simple Desk tab, and you should see the node window react. If it doesn't, make sure the IP Address that the Grid Node is bound to is correct, and refer to the grid node's included documentation.
+
+#### **!!! IMPORTANT !!!**
+QLC+ does not sync inputs/outputs between universes!
+
+If you are using more than 1 universe of fixtures, you must enable the Output checkbox for each universe that contains
+light fixtures by clicking on Universe 2/3/etc and checking the box for each you intend to use, otherwise DMX output will not work beyond Universe
+1!
+
 
 ### Onyx
 
