@@ -5,6 +5,8 @@ This guide will outline how to use the [VRSL Artnet Gridnode](https://acchosen.g
 The VRSL Artnet Gridnode is an Artnet node that can take DMX512 signals over ethernet and convert them into a pixel grid to enable its transferal within a video feed (as well as conversion to MIDI and OSC signals other uses).
 The Grid node will show up in Artnet compatible software and hardware as a proper Artnet node.
 
+![image](https://user-images.githubusercontent.com/107726700/193886336-c6df8417-d0b3-464d-b5e3-c5d0df023c6c.png)
+
 **To use the Gridnode, ensure that Java is installed on your system.**
 
 ## The Gridnodes Role
@@ -13,7 +15,7 @@ The Grid node will show up in Artnet compatible software and hardware as a prope
 
 2. When the grid gets the DMX data, it displays the values in the application window as an array of monochrome pixels, 0 -> 1 representing 0 -> 255.
 
-3. The grid's window is captured into the streaming software and positioned at the bottom of a stream/video that has a 16:9 aspect ratio.
+3. The grid's window is captured into the streaming software and positioned at the edge of a stream/video that has a 16:9 aspect ratio.
 
 4. Once inside unity, a camera in the scene isolates it from the video feed into a render texture.
 
@@ -21,11 +23,9 @@ The Grid node will show up in Artnet compatible software and hardware as a prope
 
 6. The custom render textures are then sent to the lighting fixtures, where the signals are to be read and converted into actions.
 
-The channels of the grid start from the bottom left corner (channel 1) counting up as you move right, starting a new row every 26 channels.
-
 ## DMX Form Factor
 
-The form factor of DMX data within a video can be **Horizontal** (placed on the bottom of the video) or **Vertical** (on the side of the video).
+The form factor of DMX data within a video can be **Horizontal** (placed on the bottom of the video) or **Vertical** (on the right of the video).
 The vertical orientation suits venues which prefer square UV mappings. The horizontal orientation suits venues which prefer rectilinear UV mappings, and allows for more universes.
 
 The horizontal orientation features a grid of 120 x 13 channels. (1560 Channels). The vertical orientation features a grid of 13 x 67 channels. (871 Channels).
