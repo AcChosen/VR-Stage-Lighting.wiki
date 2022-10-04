@@ -45,7 +45,7 @@ This menu contains every prefab you'll need to spawn.
 The DMX Reader Screens are the entry points for the video feed into Unity.
 
 - (USharp Video Player) utilizes a video player, and is to go in the uploaded version of the VRChat world.
-- (Desktop to Editor) utilizes uDesktopDuplication, and is to go in the [Dummy Rig](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Lighting-Your-World-%5BWIP%5D#making-a-dummy-rig) of your VRChat world.
+- (Desktop to Editor) utilizes uDesktopDuplication, and is to go in the [Dummy Rig](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Lighting-Your-World#making-a-dummy-rig) of your VRChat world.
 
 The Fixture Prefabs buttons will spawn a prefab according to the current DMX Grid Mode setting.
 
