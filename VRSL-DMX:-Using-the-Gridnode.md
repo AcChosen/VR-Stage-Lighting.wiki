@@ -55,13 +55,11 @@ Once the Output box is checked, open the Grid Node and start it if you haven't a
 
 Add a fixture definition and move some sliders in the Simple Desk tab, and you should see the node window react. If it doesn't, make sure the IP Address that the Grid Node is bound to is correct, and refer to the grid node's included documentation.
 
-#### **!!! IMPORTANT !!!**
-QLC+ does not sync inputs/outputs between universes!
+#### NOTE: QLC+ does not sync inputs/outputs between universes!
 
 If you are using more than 1 universe of fixtures, you must enable the Output checkbox for each universe that contains
 light fixtures by clicking on Universe 2/3/etc and checking the box for each you intend to use, otherwise DMX output will not work beyond Universe
 1!
-
 
 ### Onyx
 
