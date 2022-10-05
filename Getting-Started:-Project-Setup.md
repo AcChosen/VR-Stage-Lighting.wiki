@@ -9,7 +9,7 @@ First things first, we'll list the requirements that you need to get started so 
 
 - [Unity 2019.4](https://unity3d.com/get-unity/download/archive)
 - [VRChat SDK3 for Worlds](https://vrchat.com/download/sdk3-worlds)
-- [UdonSharp](https://github.com/vrchat-community/UdonSharp)
+- [UdonSharp](https://github.com/vrchat-community/UdonSharp/releases/tag/v0.20.3)
 - [USharp Video Player](https://github.com/MerlinVR/USharpVideo)
 - PostProcessing Stack V2 (Unity Package Manager)
 - [uDesktopDuplication 1.8.0](https://github.com/hecomi/uDesktopDuplication/releases/tag/v1.8.0)
