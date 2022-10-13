@@ -26,12 +26,12 @@ This page provides fixture definitions for all DMX light fixtures provided by VR
 | 2 | Unused |
 | 3 | Unused |
 | 4 | Unused |
-| 5 | Dimmer |
-| 6 | Red |
-| 7 | Green |
-| 8 | Blue |
-| 9 | Strobe |
-| 10 | Unused |
+| 5 | Unused |
+| 6 | Dimmer |
+| 7 | Strobe |
+| 8 | Red |
+| 9 | Green |
+| 10 | Blue |
 | 11 | Unused |
 | 12 | Unused |
 | 13 | Unused |
@@ -52,12 +52,12 @@ This page provides fixture definitions for all DMX light fixtures provided by VR
 | 2 | Unused |
 | 3 | Unused |
 | 4 | Unused |
-| 5 | Dimmer |
-| 6 | Red |
-| 7 | Green |
-| 8 | Blue |
-| 9 | Strobe |
-| 10 | Unused |
+| 5 | Unused |
+| 6 | Dimmer |
+| 7 | Strobe |
+| 8 | Red |
+| 9 | Green |
+| 10 | Blue |
 | 11 | Unused |
 | 12 | Unused |
 | 13 | Unused |
@@ -78,12 +78,12 @@ This page provides fixture definitions for all DMX light fixtures provided by VR
 | 2 | Unused |
 | 3 | Unused |
 | 4 | Unused |
-| 5 | Dimmer |
-| 6 | Red |
-| 7 | Green |
-| 8 | Blue |
-| 9 | Strobe |
-| 10 | Unused |
+| 5 | Unused |
+| 6 | Dimmer |
+| 7 | Red |
+| 8 | Green |
+| 9 | Blue |
+| 10 | Strobe |
 | 11 | Unused |
 | 12 | Unused |
 | 13 | Unused |
@@ -95,14 +95,14 @@ This page provides fixture definitions for all DMX light fixtures provided by VR
 | 2 | Pan Fine |
 | 3 | Tilt |
 | 4 | Tilt Fine |
-| 5 | Dimmer |
-| 6 | Red |
-| 7 | Green |
-| 8 | Blue |
-| 9 | Strobe |
-| 10 | Zoom |
-| 11 | GOBO |
-| 12 | GOBO Spin Speed |
+| 5 | Zoom |
+| 6 | Dimmer |
+| 7 | Strobe |
+| 8 | Red |
+| 9 | Green |
+| 10 | Blue |
+| 11 | GOBO Spin Speed |
+| 12 | GOBO |
 | 13 | Mover Speed |
 
 ### Moving Wash - 13ch
@@ -112,12 +112,12 @@ This page provides fixture definitions for all DMX light fixtures provided by VR
 | 2 | Pan Fine |
 | 3 | Tilt |
 | 4 | Tilt Fine |
-| 5 | Dimmer |
-| 6 | Red |
-| 7 | Green |
-| 8 | Blue |
-| 9 | Strobe |
-| 10 | Zoom |
+| 5 | Zoom |
+| 6 | Dimmer |
+| 7 | Strobe |
+| 8 | Red |
+| 9 | Green |
+| 10 | Blue |
 | 11 | Unused |
 | 12 | Unused |
 | 13 | Mover Speed |
