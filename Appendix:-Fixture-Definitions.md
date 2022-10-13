@@ -138,3 +138,32 @@ This page provides fixture definitions for all DMX light fixtures provided by VR
 | 11 | Dimmer |
 | 12 | Beam Thickness |
 | 13 | Pan/Tilt Speed |
+
+### 6x4 Light - 5ch
+| Channel | Data |
+|-----|-----|
+| 1 | Dimmer |
+| 2 | Red |
+| 3 | Green |
+| 4 | Blue |
+| 5 | Strobe |
+
+
+### Multi Dimmer Lightbar - 15ch
+| Channel | Data |
+|-----|-----|
+| 1 | Red|
+| 2 | Green|
+| 3 | Blue|
+| 4 | Dimmer #1 |
+| 5 | Dimmer #2 |
+| 6 | Dimmer #3 |
+| 7 | Dimmer #4 |
+| 8 | Dimmer #5 |
+| 9 | Dimmer #6 |
+| 10 | Dimmer #7 |
+| 11 | Dimmer #8 |
+| 12 | Dimmer #9 |
+| 13 | Dimmer #10 |
+| 14 | Dimmer #11 |
+| 15 | Dimmer #12 |
