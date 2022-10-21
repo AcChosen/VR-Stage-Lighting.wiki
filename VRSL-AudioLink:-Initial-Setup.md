@@ -1,3 +1,5 @@
+## Start
+
 For this series, we'll be using this demonstration scene as the example starting point for VRSL AudioLink. As stated before, most of this information can be found in the [Project Setup Guide](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Getting-Started:-Project-Setup), so do ensure you read that guide first before coming to this one. You can use whatever scene you may wish, but do note that there are 3 important things setup for this scene:
 - The `VRSL-LocalUIControlPanel` prefab is present in this scene. As stated in the project setup guide, this is where most of the global settings for VRSL will be located.
 - The `Directional Light (For Depth)` prefab is also present in this scene. This adds the depth-texture to the scene, which allows for most of VRSL's effects to work properly.
