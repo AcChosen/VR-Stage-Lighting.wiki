@@ -87,7 +87,7 @@ Once we have the prefab in, we can go ahead and set a default video to use for o
 
 ![](https://imgur.com/Rs6uNlK.png)
 
-### Getting Usharp Video To Work In The Editor
+## Getting Usharp Video To Work In The Editor
 
 **NOTE: THIS TRICK MAY OR MAY NOT WORK FOR YOU DEPENDING ON HOW YOU HAVE CERTAIN DLLS INSTALLED. THIS TRICK INVOLVES MODIFYING A SMALL EDITOR SCRIPT THAT CAME WITH USHARP VIDEO. (Re-Implementing a fix that wasn't included in the unitypackage version of UsharpVideo.)**
 
