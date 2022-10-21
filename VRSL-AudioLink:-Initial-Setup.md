@@ -44,3 +44,12 @@ Once this menu is open, you'll see a large list of buttons. These buttons spawn 
 Which will spawn the AudioLink prefab into your world like so:
 
 ![](https://imgur.com/6PdsgC2.png)
+
+
+Afterward, we can go ahead and move to spawn a controller for AudioLink. There are buttons for bot the standard AudioLink Controller that comes with AudioLink and the modified AudioLink Controller specifically for VRSL. For this tutorial, we will be using the modified `AudioLinkController-WithVRSLSmoothing`. To spawn it, click the `Spawn VRSL AudioLink Controller Button:
+
+![](https://imgur.com/8gDdrdx.png)
+
+Once zoomed in on the controller after it spawned, it should look something like this:
+
+![](https://imgur.com/wq1fr0W.png)
