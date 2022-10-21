@@ -19,6 +19,8 @@ Next, since we are not using DMX mode in this project we will go ahead and disab
 
 ![](https://i.imgur.com/sD6favs.png)
 
+---
+
 ## Using the Control Panel
 
 Now that the Control Panel is ready to go, we'll begin setting up AudioLink by spawning the appropriate prefabs. To do this, click the `Show Options` button on the VRSL Control Panel, which should drop down a few more options like this:
@@ -27,5 +29,18 @@ Now that the Control Panel is ready to go, we'll begin setting up AudioLink by s
 
 ![](https://imgur.com/pJWsdvq.png)
 
+Next, hit the `Show AudioLink Prefab Spawn Buttons`, which will show a list of useful buttons to spawn all the prefabs you may need for your VRSL AudioLink project.
 
 
+![](https://imgur.com/rnPMPtp.png)
+
+![](https://imgur.com/zEShGxh.png)
+
+
+Once this menu is open, you'll see a large list of buttons. These buttons spawn both AudioLink and VRSL AudioLink prefabs. This guide assumes you're starting completely from zero, So the first thing we'll do is add the AudioLink prefab itself. You can do that from the control panel directly by hitting the `Spawn Standard AudioLink Prefab` button:
+
+![](https://imgur.com/typ0xLQ.png)
+
+Which will spawn the AudioLink prefab into your world like so:
+
+![](https://imgur.com/6PdsgC2.png)
