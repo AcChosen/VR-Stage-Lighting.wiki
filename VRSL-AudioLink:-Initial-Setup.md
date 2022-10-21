@@ -1,1 +1,31 @@
-Test
+For this series, we'll be using this demonstration scene as the example starting point for VRSL AudioLink. As stated before, most of this information can be found in the [Project Setup Guide](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Getting-Started:-Project-Setup), so do ensure you read that guide first before coming to this one. You can use whatever scene you may wish, but do note that there are 3 important things setup for this scene:
+- The `VRSL-LocalUIControlPanel` prefab is present in this scene. As stated in the project setup guide, this is where most of the global settings for VRSL will be located.
+- The `Directional Light (For Depth)` prefab is also present in this scene. This adds the depth-texture to the scene, which allows for most of VRSL's effects to work properly.
+- A Layer called `PostProcessing` has been added. The default Post Processing prefabs in VRSL look for a layer called PostProcessing and will automatically assign itself to it if it can find it. Once you've done that, ensure that a `Post-process Layer` component is added to your main camera with the layer parameter on it set to your `PostProcessing` Layer.
+
+You can see all of this here in this image:
+
+![](https://i.imgur.com/GZqNxfo.png)
+
+---
+
+## Setting Up the Control Panel
+
+Before we jump into AudioLink, we need to set up the VRSL control panel to be in AudioLink Mode. To do this, open the control panel by hitting this button and the window should appear before you: 
+
+![](https://i.imgur.com/OphbSNk.png)
+
+Next, since we are not using DMX mode in this project we will go ahead and disable it and all of its features. If you intend to use both DMX and AudioLink in your project, go ahead and skip this step, otherwise, hit the purple DMX button, which should turn it red like this:
+
+![](https://i.imgur.com/sD6favs.png)
+
+## Using the Control Panel
+
+Now that the Control Panel is ready to go, we'll begin setting up AudioLink by spawning the appropriate prefabs. To do this, click the `Show Options` button on the VRSL Control Panel, which should drop down a few more options like this:
+![](https://imgur.com/8VtDLT3.png)
+
+
+![](https://imgur.com/pJWsdvq.png)
+
+
+
