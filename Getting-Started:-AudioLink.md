@@ -3,6 +3,7 @@ This is the getting started page for the AudioLink integration of VRSL. This gui
 
 
 ## Documentation Table of Contents
+---
 
  This guide will go over the following steps:
 ### - How To Set Up AudioLink For VRSL
