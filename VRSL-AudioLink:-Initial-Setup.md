@@ -115,5 +115,11 @@ If you hit play now, the video should now start to play inside the Editor!:
 
 ![](https://imgur.com/1kNORQk.png)
 
+This will not affect how the video player works in-game, only in the editor. This modification is very useful for testing your AudioLink setup with multiple videos with various audio qualities. Some other video players may already have this feature implemented, but since we are using USharp Video as a baseline, this modification will be necessary. 
+
+
+## Usharp Video Into AudioLink
+
+Here is where we set up Usharp Video to properly connect to AudioLink while supporting both the video player in Usharp Video as well as its Stream player, which is accessed by hitting the Stream/Video switch on the USharp Video Player's in-game UI menu.
 
 
