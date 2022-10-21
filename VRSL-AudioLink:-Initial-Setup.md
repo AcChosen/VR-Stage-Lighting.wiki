@@ -1,4 +1,4 @@
-## Start
+# Start
 
 For this series, we'll be using this demonstration scene as the example starting point for VRSL AudioLink. As stated before, most of this information can be found in the [Project Setup Guide](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Getting-Started:-Project-Setup), so do ensure you read that guide first before coming to this one. You can use whatever scene you may wish, but do note that there are 3 important things setup for this scene:
 - The `VRSL-LocalUIControlPanel` prefab is present in this scene. As stated in the project setup guide, this is where most of the global settings for VRSL will be located.
@@ -11,7 +11,7 @@ You can see all of this here in this image:
 
 ---
 
-## Setting Up the Control Panel
+# Setting Up the Control Panel
 
 Before we jump into AudioLink, we need to set up the VRSL control panel to be in AudioLink Mode. To do this, open the control panel by hitting this button and the window should appear before you: 
 
@@ -23,7 +23,7 @@ Next, since we are not using DMX mode in this project we will go ahead and disab
 
 ---
 
-## Using the Control Panel
+# Using the Control Panel
 
 Now that the Control Panel is ready to go, we'll begin setting up AudioLink by spawning the appropriate prefabs. To do this, click the `Show Options` button on the VRSL Control Panel, which should drop down a few more options like this:
 ![](https://imgur.com/8VtDLT3.png)
@@ -55,3 +55,25 @@ Afterward, we can go ahead and move to spawn a controller for AudioLink. There a
 Once zoomed in on the controller after it spawned, it should look something like this:
 
 ![](https://imgur.com/wq1fr0W.png)
+
+Afterwhich, you will want to ensure that the controller is connected to your AudioLink prefab. To do this, open the dropdown button on the `AudioLinkController-WithVRSLSmoothing` prefab in your hierarchy to access its children. 
+
+![](https://imgur.com/GArLPiC.png)
+
+From there click on the `AudioLinkController` object to view its script in the inspector. 
+
+![](https://imgur.com/0jl7aOr.png)
+
+Finally, drag the `AudioLink` prefab from your hierarchy into the "AudioLink" parameter of the `AudioLinkController` script.
+
+
+![](https://imgur.com/b5PSNsW.png)
+
+---
+
+
+# Connecting AudioLink to the USharp Video Player
+
+For the rest of this tutorial to make sense, we need a source of audio to feed into AudioLink. 
+
+
