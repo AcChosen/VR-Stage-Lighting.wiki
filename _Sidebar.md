@@ -3,9 +3,9 @@
 
 ## VRSL AudioLink
 - [Start Here](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Getting-Started:-AudioLink)
-- [Initial Setup](https://github.com/AcChosen/VR-Stage-Lighting/wiki/AudioLink:-Initial-Setup)
-- [Setting Up Fixtures](https://github.com/AcChosen/VR-Stage-Lighting/wiki/AudioLink:-Setting-Up-Fixtures)
-- [Controlling/Animating Fixtures](https://github.com/AcChosen/VR-Stage-Lighting/wiki/AudioLink:-Controlling-Fixtures)
+- [Initial Setup](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-AudioLink:-Initial-Setup)
+- [Setting Up Fixtures](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-AudioLink:-Setting-Up-Fixtures)
+- [Controlling/Animating Fixtures](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-AudioLink:-Controlling-Fixtures)
 
 ## VRSL DMX
 - [Start Here](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Start-Here)
