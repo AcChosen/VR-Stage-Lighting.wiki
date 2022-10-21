@@ -74,6 +74,46 @@ Finally, drag the `AudioLink` prefab from your hierarchy into the "AudioLink" pa
 
 # Connecting AudioLink to the USharp Video Player
 
-For the rest of this tutorial to make sense, we need a source of audio to feed into AudioLink. 
+For the rest of this tutorial to make sense, we will need a source of audio to feed into AudioLink. 
+The rest of this page will be focused on getting the USharp Video Player to work both in Editor and in VRChat with AudioLink.
+If you already know how to set up your video player or audio source with AudioLink, go ahead and skip to the next chapter.
+
+
+So, let's start by dragging the Standard USharp Video Prefab into the world. You can do this by going to `Assets/USharpVideo` in your projects folder, then dragging the `USharpVideo.prefab` into your scene. You should get something like this:
+
+![](https://imgur.com/rVhV01B.png)
+
+Once we have the prefab in, we can go ahead and set a default video to use for our testing. (Note: This video _must_ be a video and not a livestream as the following steps to get videos to work in Editor will _not_ work for livestreams). I picked a video that had a strong drum start so that I can see how the bass and lower mids react rather quickly.
+
+![](https://imgur.com/Rs6uNlK.png)
+
+### Getting Usharp Video To Work In The Editor
+
+**NOTE: THIS TRICK MAY OR MAY NOT WORK FOR YOU DEPENDING ON HOW YOU HAVE CERTAIN DLLS INSTALLED. THIS TRICK INVOLVES MODIFYING A SMALL EDITOR SCRIPT THAT CAME WITH USHARP VIDEO. (Re-Implementing a fix that wasn't included in the unitypackage version of UsharpVideo.)**
+
+If you attempt to try to play your scene in Editor now, most likely, you will have UsharpVideo spitting errors out at you like this:
+
+![](https://imgur.com/eFbhVwl.png)
+
+This is because one of UsharpVideo's Editor scripts is looking for the `youtube-dl.exe` file that usually comes installed with VRChat. This is what VRChat uses to playback youtube videos in the Unity Video Player. Due to certain circumstances that are too complex to explain, VRChat now instead uses a similar file called `yt-dlp.exe`. What we need to fix this error is to tell the editor script to look for `yt-dlp.exe` instead of `youtube-dl.exe`.
+
+After leaving play mode... in your project window, go to the search bar and search for `EditorURLResolverShim.cs`. This is the file we're going to be editing. Double-clicking the file in unity will open it in whatever default text editor has been set for Unity (Usually Visual Studio). You can also right-click the file and choose "Show In Explorer" to see the file in windows and open it with whatever text editor of your choice.
+
+![](https://imgur.com/C4hhmy0.png)
+
+Once you have opened the file in your text editor of your choice, you'll want to travel to line 30, which should say something along the lines of `youtubeDLPath = string.Join("\\", splitPath.Take(splitPath.Length - 2)) + "\\VRChat\\VRChat\\Tools\\youtube-dl.exe";` as pictured here:
+
+![](https://imgur.com/gibKei6.png)
+
+What we need to change is the `youtube-dll.exe` part towards the end and replace it with `yt-dlp.exe`. The line should now read `youtubeDLPath = string.Join("\\", splitPath.Take(splitPath.Length - 2)) + "\\VRChat\\VRChat\\Tools\\yt-dlp.exe";` like so:
+
+![](https://imgur.com/sPOYaqy.png)
+
+Once you've confirmed the changes, save the file (either with CTL + S or hitting `File>Save` and _not_ "Save As") and close your text editor.
+
+If you hit play now, the video should now start to play inside the Editor!:
+
+![](https://imgur.com/1kNORQk.png)
+
 
 
