@@ -132,6 +132,11 @@ First, under the `UsharpVideo` object in the hierarchy, click the `Internals` ob
 
 ![](https://imgur.com/NOR27NH.png)
 
+Afterward, we'll set the `Audio Sources` property's size back to 3 now. This will populate the list with 3 copies of the `VideoAudioSource` object. We need to do this as the `UsharpVideoPlayer` is looking for 2 more audio source components for the stream player specifically.
+
+
+![](https://imgur.com/rFrtpkt.png)
+
 Next, under the `AudioSources` object in the hierarchy, click on its arrow to look at that object's children and click on the `VideoAudioSource` object to view it in the inspector. In the inspector, click the `Add Component` button to add a component. In the search dialog that pops up after clicking the `Add Component` button, search for `VRC AVPro Video Speaker` and add it to the object.
 ![](https://imgur.com/YsEKZJX.png)
 ![](https://imgur.com/WYMY39a.png)
@@ -144,13 +149,19 @@ And if you haven't already, make sure to set the `Mode` parameter of the compone
 
 ![](https://imgur.com/Od4UHua.png)
 
-Finally, you should now be able to disable the two `StreamAudioSource` objects as they will no longer be needed.
+Next, we will need to remove the `VRC AVPro Video Speaker` components from the two `StreamAudioSource` components as they will not be needed and may cause conflicts. To do this, go to both the left and right `StreamAudioSource` objects and right click on the title of the `VRC AVPro Video Speaker` to open a dialog menu. In that menu, click `Remove Component`. Because this is a prefab, the component will still be visible but be greyed out and says `(Removed)` at the end of its title. Do not worry though, the component is actually removed, but Unity has the original state of the prefab stored, so you this allows you to revert this change if you wanted to in the future. The steps should be like this:
+
+ ![](https://imgur.com/HkjHoh1.png)
+
+Finally, you should now be able to disable the two `StreamAudioSource` objects themselves as they will no longer be needed either.
 
 ![](https://imgur.com/X7wYDjm.png) 
 
+![](https://imgur.com/VSCLAZi.png)
+
 ### Attaching The Audio Source to AudioLink
 
-We are now ready to attach the audio source to audio link and give it a test.
+We are now ready to attach the audio source to the `AudioLink` object and give it a test.
 To do this we, simply drag our `VideoAudioSource` object into the the `Audio Source` parameter on our `AudioLink` object like so:
 
 ![](https://imgur.com/odubAJq.png)
@@ -184,3 +195,20 @@ Go on twitch or youtube and find a stream that is currently live that is playing
 
 ![](https://imgur.com/VnUdXJH.png)
 
+And now, after we wait for it to load and play any ads, we should hear the sound coming through and AudioLink reacting to it properly just like the video player!: 
+
+![](https://imgur.com/CkFuh8Q.png)
+
+
+## Finishing Up
+
+We are now ready to start adding VRSL fixtures to the scene. To recap, this is everything we've done so far:
+
+- We have set up the VRSL Control Panel to be in AudioLink mode
+- We have added the AudioLink object and AudioLink Controller to the scene.
+- We have added the USharp Video Player and configured it to work in Editor.
+- We have connected the USharp Video Player to AudioLink while ensuring both Stream and Video Player compatibility.
+
+If you have ensured you have followed the steps, here is the link to the next chapter/page:
+
+[Setting Up Fixtures!](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-AudioLink:-Setting-Up-Fixtures)
