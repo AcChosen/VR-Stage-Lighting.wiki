@@ -157,7 +157,7 @@ To do this we, simply drag our `VideoAudioSource` object into the the `Audio Sou
 
 ![](https://imgur.com/1TrJThD.png)
 
-After you've done this, we'll want to go ahead and disable spatializing on our the object. This is for the sake of simplicity as it will allow us to hear the music and see how AudioLink reacts anywhere in the world. To remove spatialization, on the same `VideoAudioSource object, there will be another script above the `VRC AVPro Video Speaker` script called the `VRC SPatial Audio Source` script. in that script, under the `Advanced Options` drop down, there should be a checkbox that says `Enable Spatialization`. Go ahead and uncheck that, and that will for the audio source to be 2D instead of 3D.
+After you've done this, we'll want to go ahead and disable spatializing on our the object. This is for the sake of simplicity as it will allow us to hear the music and see how AudioLink reacts anywhere in the world. To remove spatialization, on the same `VideoAudioSource` object, there will be another script above the `VRC AVPro Video Speaker` script called the `VRC SPatial Audio Source` script. in that script, under the `Advanced Options` drop down, there should be a checkbox that says `Enable Spatialization`. Go ahead and uncheck that, and that will for the audio source to be 2D instead of 3D.
 
 ![](https://imgur.com/U9bQT0J.png)
 
