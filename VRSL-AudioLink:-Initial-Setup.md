@@ -123,3 +123,18 @@ This will not affect how the video player works in-game, only in the editor. Thi
 Here is where we set up Usharp Video to properly connect to AudioLink while supporting both the video player in Usharp Video as well as its Stream player, which is accessed by hitting the Stream/Video switch on the USharp Video Player's in-game UI menu.
 
 
+To begin, we need to reduce the number of audio sources on the Usharp Player down to one. To do that, we're going to make the `VideoAudioSource` object under the `AudioSources` object able to support both the Unity Video player and the AVPro Stream Player. 
+
+First, under the `UsharpVideo` object in the hierarchy, click the `Internals` object to the `VideoPlayerManager` component attached to it in the inspector. In that component, reduce the `Audio Sources` property's size down to 1 so that only the `VideoAudioSource` object is listed there.
+
+![](https://imgur.com/8FFj5Rm.png)
+
+![](https://imgur.com/NOR27NH.png)
+
+Next, under the `AudioSources` object in the hierarchy, click on its arrow to look at that object's children and click on the `VideoAudioSource` object to view it in the inspector. In the inspector, click the `Add Component` button to add a component. In the search dialog that pops up after clicking the `Add Component` button, search for `VRC AVPro Video Speaker` and add it to the object.
+![](https://imgur.com/YsEKZJX.png)
+![](https://imgur.com/WYMY39a.png)
+
+You should now see this component in the `VideoAudioSource` object:
+
+![](https://imgur.com/Q1fR5p5.png)
