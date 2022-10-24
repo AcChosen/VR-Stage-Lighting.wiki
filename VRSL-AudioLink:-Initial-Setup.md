@@ -122,6 +122,7 @@ This will not affect how the video player works in-game, only in the editor. Thi
 
 Here is where we set up Usharp Video to properly connect to AudioLink while supporting both the video player in Usharp Video as well as its Stream player, which is accessed by hitting the Stream/Video switch on the USharp Video Player's in-game UI menu.
 
+### Reducing The Number of Audio Sources
 
 To begin, we need to reduce the number of audio sources on the Usharp Player down to one. To do that, we're going to make the `VideoAudioSource` object under the `AudioSources` object able to support both the Unity Video player and the AVPro Stream Player. 
 
@@ -138,3 +139,36 @@ Next, under the `AudioSources` object in the hierarchy, click on its arrow to lo
 You should now see this component in the `VideoAudioSource` object:
 
 ![](https://imgur.com/Q1fR5p5.png)
+
+And if you haven't already, make sure to set the `Mode` parameter of the component to `Stereo Mix` to ensure that the audio source plays both the left and right channels of the incoming signal. 
+
+![](https://imgur.com/Od4UHua.png)
+
+Finally, you should now be able to disable the two `StreamAudioSource` objects as they will no longer be needed.
+
+![](https://imgur.com/X7wYDjm.png) 
+
+### Attaching The Audio Source to AudioLink
+
+We are now ready to attach the audio source to audio link and give it a test.
+To do this we, simply drag our `VideoAudioSource` object into the the `Audio Source` parameter on our `AudioLink` object like so:
+
+![](https://imgur.com/odubAJq.png)
+
+![](https://imgur.com/1TrJThD.png)
+
+After you've done this, we'll want to go ahead and disable spatializing on our the object. This is for the sake of simplicity as it will allow us to hear the music and see how AudioLink reacts anywhere in the world. To remove spatialization, on the same `VideoAudioSource object, there will be another script above the `VRC AVPro Video Speaker` script called the `VRC SPatial Audio Source` script. in that script, under the `Advanced Options` drop down, there should be a checkbox that says `Enable Spatialization`. Go ahead and uncheck that, and that will for the audio source to be 2D instead of 3D.
+
+![](https://imgur.com/U9bQT0J.png)
+
+We are now ready for our first official test! Since we have set up youtube playback inside the editor, we can check for compatibility with the basic video player within the editor by dragging our `AudioLinkController` into view and seeing if it reacts to the audio. When you are ready, hit the play button and see for any movement from the controller's UI.
+
+![](https://imgur.com/Y0JSyaC.png)
+
+If you see the controller reacting like this then that means you have set the controller up properly! The next thing we will want to test is if the stream player also works. Unfortunately, we'll have to do that within the game itself, so go ahead and leave play mode and get ready to test it in-game! 
+
+If you haven't already, make sure that you have a `VRCWorld` object inside your scene as well as make sure you have all your initial VRChat world settings enabled and go ahead and hit the `Build & Test` button after you've logged into the `VRChat SDK` panel
+
+![](https://imgur.com/nucnu6C.png)
+
+
