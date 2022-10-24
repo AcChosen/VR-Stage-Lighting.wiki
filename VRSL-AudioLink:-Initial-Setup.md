@@ -165,10 +165,22 @@ We are now ready for our first official test! Since we have set up youtube playb
 
 ![](https://imgur.com/Y0JSyaC.png)
 
-If you see the controller reacting like this then that means you have set the controller up properly! The next thing we will want to test is if the stream player also works. Unfortunately, we'll have to do that within the game itself, so go ahead and leave play mode and get ready to test it in-game! 
+If you see the controller reacting like this then that means you have set the controller up properly! The next thing we will want to test is if the stream player also works. Unfortunately, we'll have to do that within the game itself, so leave play mode and get ready to test it in-game! 
 
 If you haven't already, make sure that you have a `VRCWorld` object inside your scene as well as make sure you have all your initial VRChat world settings enabled and go ahead and hit the `Build & Test` button after you've logged into the `VRChat SDK` panel
 
 ![](https://imgur.com/nucnu6C.png)
 
+In-game we can see that the video player is still working as expected:
+
+![](https://imgur.com/q11XlxM.png)
+
+Now we want to go ahead and test the stream player. Switch the player to stream mode as such. This will stop the current youtube video from playing and switch it to stream mode.
+
+![](https://imgur.com/qL0uJIo.png)
+
+
+Go on twitch or youtube and find a stream that is currently live that is playing music. There are many streams out there that play music 24/7 so its recommended to give one of those a try. For this tutorial, we're going to test the Monstercat TV stream on twitch, which runs 24/7 music from their library of stream-friendly music. So click the URL link and add it to the video player and it should start playing automatically:
+
+![](https://imgur.com/VnUdXJH.png)
 
