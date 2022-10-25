@@ -29,26 +29,29 @@ All of these require a [**VRSL-Compatible Unity Project**](https://github.com/Ac
 
 ---
 
-The VRSL Gridnode is an Artnet compatible device used to convert Artnet DMX into the DMX via Video used by VRSL. 
+### - [Using the Gridnode](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Using-the-Gridnode)
 
+The VRSL Gridnode is an Artnet compatible device used to convert Artnet DMX into the DMX via Video used by VRSL. 
 It is required for VRSL's use, and can be acquired [here](https://acchosen.gumroad.com/l/xYaPu).
 
-To learn how to setup the VRSL Gridnode, see: [`VRSL DMX: Using the Gridnode`](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Using-the-Gridnode)
-
 ---
+
+### - [DesktopDupe and DummyRig](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-DesktopDupe-and-DummyRig)
 
 For starting out or programming a show, you are not required to run a stream to use VRSL. This is because uDesktopDuplication can be used to treat a live capture of one of your computer monitors as the incoming feed for VRSL.
 
-For detailed setup of this see: [`VRSL DMX: DesktopDupe and DummyRig`](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-DesktopDupe-and-DummyRig)
-
 ---
+
+### - [Your First Stream](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Your-First-Stream)
 
 Once you have prepared your show, to show it to others all you have to do is stream your video.
-
-For more information about streaming and minimizing latency, see: [`VRSL DMX: Your First Stream`](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Your-First-Stream)
+This page contains information about streaming and minimizing latency.
 
 ---
 
-Another part of VRSL designed for ease-of-use is the process of setting up your world to support VRSL fixture control.
+### - [Lighting Your World](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Lighting-Your-World-%5BWIP%5D)
 
-For more details about doing so, see: [`VRSL DMX: Lighting Your World`](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Lighting-Your-World-%5BWIP%5D)
+Another part of VRSL designed for ease-of-use is the process of setting up your world to support VRSL fixture control.
+This page will guide you through equipping your world with VRSL light fixtures.
+
+---
