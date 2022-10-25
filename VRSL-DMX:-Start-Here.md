@@ -49,7 +49,7 @@ This page contains information about streaming and minimizing latency.
 
 ---
 
-### - [Lighting Your World](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Lighting-Your-World-%5BWIP%5D)
+### - [Lighting Your World](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Lighting-Your-World)
 
 Another part of VRSL designed for ease-of-use is the process of setting up your world to support VRSL fixture control.
 This page will guide you through equipping your world with VRSL light fixtures.
