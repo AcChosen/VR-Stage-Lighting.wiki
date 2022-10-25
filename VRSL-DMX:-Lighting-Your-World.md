@@ -57,7 +57,10 @@ You are now ready to populate your world with DMX Fixtures. Remember that the am
 
 The final step before the lights are ready is patching. 
 
-#### If you are unfamiliar with DMX, you can read about patching in the [DMX appendix entry](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Appendix:-DMX).
+#### Notes for new users!
+> If you are unfamiliar with DMX, you can read about patching in the [DMX appendix entry](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Appendix:-DMX).
+> 
+> Also, it can help immensely if you create your venue's **patch sheet** at the same time you are patching the fixtures within Unity, as spreadsheet software can do a lot of the work for you. Follow [this guide](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Making-a-Patch-Sheet), resuming here once you have the patch sheet.
 
 To patch a fixture with VRSL, select the prefab so you can see the `VRSL Stage Lighting_DMX` Script.
 
