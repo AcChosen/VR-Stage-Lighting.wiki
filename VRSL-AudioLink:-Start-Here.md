@@ -3,14 +3,14 @@ This is the getting started page for the AudioLink integration of VRSL. This gui
 
 
 ## Documentation Table of Contents
+
+The steps to begin using VRSL AudioLink are as follows:
+
 ---
 
- This guide will go over the following steps:
 ### - [How To Set Up AudioLink For VRSL](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-AudioLink:-Initial-Setup)
 
-
 This page will demonstrate the different prefab setups needed to get AudioLink to work with VRSL as well as configurations needed to be done inside the VRSL Control Panel to optimize your project for VRSL with AudioLink.
-
 
 ---
 
