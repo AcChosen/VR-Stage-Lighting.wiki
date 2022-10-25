@@ -1,5 +1,3 @@
-# Start
-
 For this series, we'll be using this demonstration scene as the example starting point for VRSL AudioLink. As stated before, most of this information can be found in the [Project Setup Guide](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Getting-Started:-Project-Setup), so do ensure you read that guide first before coming to this one. You can use whatever scene you may wish, but do note that there are 3 important things setup for this scene:
 - The `VRSL-LocalUIControlPanel` prefab is present in this scene. As stated in the project setup guide, this is where most of the global settings for VRSL will be located.
 - The `Directional Light (For Depth)` prefab is also present in this scene. This adds the depth-texture to the scene, which allows for most of VRSL's effects to work properly.
@@ -8,8 +6,6 @@ For this series, we'll be using this demonstration scene as the example starting
 You can see all of this here in this image:
 
 ![](https://i.imgur.com/GZqNxfo.png)
-
----
 
 # Setting Up the Control Panel
 
@@ -20,8 +16,6 @@ Before we jump into AudioLink, we need to set up the VRSL control panel to be in
 Next, since we are not using DMX mode in this project we will go ahead and disable it and all of its features. If you intend to use both DMX and AudioLink in your project, go ahead and skip this step, otherwise, hit the purple DMX button, which should turn it red like this:
 
 ![](https://i.imgur.com/sD6favs.png)
-
----
 
 # Using the Control Panel
 
@@ -66,11 +60,7 @@ From there click on the `AudioLinkController` object to view its script in the i
 
 Finally, drag the `AudioLink` prefab from your hierarchy into the "AudioLink" parameter of the `AudioLinkController` script.
 
-
 ![](https://imgur.com/b5PSNsW.png)
-
----
-
 
 # Connecting AudioLink to the USharp Video Player
 
