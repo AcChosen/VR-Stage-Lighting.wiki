@@ -13,7 +13,7 @@
 - [DesktopDupe and DummyRig](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-DesktopDupe-and-DummyRig)
 - [Your First Stream](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Your-First-Stream)
 - [Lighting Your World](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Lighting-Your-World)
-- [Making a Patch Sheet](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Making-a-Patch-Sheet)
+   - [Making a Patch Sheet](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Making-a-Patch-Sheet)
 
 ## Appendix
 - [DMX](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Appendix:-DMX)
