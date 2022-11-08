@@ -92,6 +92,8 @@ Let's click on our first AudioLInk Fixture prefab and get a quick glance at the 
 
 ![](https://imgur.com/YWSiKvi.png)
 
+### Connecting The Fixtures To AudioLink
+
 Before we nose dive into that, let's address the elephant in the room: How do we connect the fixtures to AudioLink?
 Assuming everything has been set up correctly so far, they should already be connected!
 The fixture shaders themselves have access to the global _AudioTexture shader texture property, so if AudioLink is working properly in your world, the fixtures should appropriately react to them. 
@@ -99,3 +101,33 @@ The fixture shaders themselves have access to the global _AudioTexture shader te
 To ensure this, go ahead and hit play in the editor window. In the previous tutorial, we set up USharp Video to be able to play videos inside of the editor. So if that part is setup, you'll see the lights immediately start reacting to the music, as shown here:
 
 ![](https://imgur.com/2pejjn9.gif)
+
+As you can see here, all 3 fixtures are reacting to the `Bass` band of AudioLink, which is the default band when you spawn a new VRSL AudioLink fixture. If you can confirm the lights reacting to AudioLink, let's go ahead and learn about the actual parameters to get these lights to actually look good.
+
+### AudioLink VRSL Fixture Parameters
+
+Here is a comprehensive list and description of each parameter on the AudioLink VRSL Script. Each parameter will be numbered and its description and number will be written below it. 
+**NOTE: THIS IS MOSTLY A MASSIVE INFORMATION DUMP ABOUT THE VRSL SCRIPT. THIS IS BETTER USED AS A REFERENCE GUIDE FROM HERE ON OUT FOR THE NEXT FEW SECTIONS OF THE TUTORIAL. IF YOU ALREADY HAVE AN IDEA OF HOW THESE WORK, GO AHEAD AND MOVE ON TO THE NEXT SECTION.**
+
+
+![](https://imgur.com/QO97ltn.png)
+
+1. `Enable Audio Link`: Enables or disables AudioLink on this particular fixture. Disabling Audiolink will cause the light to not react to any pulses and simply stay on at whatever setting it is currently set to. It is enabled by default.
+2. `Band`: Allows you to choose the frequency band the fixture is reacting to. The available bands are from 0 to 3. Band 0 = Bass. Band 1 = Low Mids. Band 2 = High Mids. Band 3 = Treble.
+3. `Delay`: Set a delay on the audio link reaction. This setting will set an offset of when the light will actually react to the audio link pulses. This is good for creating "chase" style effects where one light will pulse after another for that particular band.
+4. `Band Multiplier`: This value is multiplied by the standard 0-1 audio link band value to the light. Use this if you want your lights to pulsate more aggressively/brighter. Set it to 1 to disable.
+5. `Enable Color Chord`: Enables AudioLink's Color Chord feature onto this fixture. AudioLink will tint the light based on the general "chord" that it detects from the music. Color Chord will override all other colors that are set to this fixture until it is disabled.
+6. `Global Intensity`: A generic intensity slider from 0 to 1. This is property is useful for manually setting the max brightness of a particular fixture. This is multiplied by the Final Intensity property, so whichever property is the lowest, is the maximum brightness that the fixture can achieve.
+7. `Final Intensity`: Another generic intensity slider from 0 to 1. This is property is useful for manually setting the max brightness of a particular fixture. This is multiplied by the Global Intensity property, so whichever property is the lowest, is the maximum brightness that the fixture can achieve.
+8. `Light Color Tint`: The color of the light! This is an HDR property, so it has its own "Intensity" slider as well for simulated HDR colors. Lights are additive in nature, so changing the color to black will turn the light off.
+9. `Enable Color Texture Sampling`: Enables Texture Color Sampling for this fixture. This allows the color of the light to be tinted by the texture set in the VRSL Control Panel. You can change the texture in the VRSL Control Panel or on the `VRSL-LocalUIControlPanel` at runtime.
+10. `Texture Sampling Coordinates`: These are the UV coordinates that dictate where on the texture the fixture will sample from when texture sampling is enabled. UV coordinates are a pair of coordinate values that range from 0 to 1, with (0,0) being the bottom left and (1,1) being the top right. The default is (0.5, 0.5) which is the dead center of the texture.
+11. `Target To Follow`: The target for this fixture to follow. Currently, this only applies to the spotlight and wash light. Using animation constraints, the script has all moving lights point to a target. This is key to controlling how the light moves as the light will always follow this target and **must** have a target at all times. You can use this property to set a new target or change the target at runtime. The default target is an empty gameobject called `PanTiltTarget` which is a child of the object that the script is located on.
+12. `Spin Speed`: (Spotlight Only) This controls the spin speed/direction of GOBOs for the spotlight. Negative values spin left, and positive ones spin right.
+13. `Enable Auto Spin`: (Spotlight Only) This enables or disables the spinning feature of GOBOs for the spotlight. This is enabled by default.
+14. `Select GOBO`: (Spotlight Only) This selects a GOBO from the preset of GOBOs that a spotlight can choose from. Including the default blank GOBO, there are a total of 8 GOBOs to choose from.
+15. `Obj Renderes`: This is the list of mesh renderer objects that this script affects. This is useful for creating custom VRSL AudioLink Fixture types. _WARNING: It is recommended not to touch this property unless you know what you are doing._
+16. `Cone Width`: (Spotlight/Washlight Only) This controls the radius of the beam for these fixtures. Increase it to make it wider, decrease it to make it smaller.
+17. `Cone Length`: (Spotlight/WashlightOnly) This controls the length of the volumetric beam for these fixtures. Increase to make it longer, decrease to make it shorter.
+18. `Max Cone Length`: (Spotlight/WashlightOnly) This controls the maximum length of the volumetric beam. This is from regular cone length in that it actually stretches the mesh of the cone that represents the volumetric. It is recommended not to change this much unless you __really__ need to extend the length of the beam past the default.
+
