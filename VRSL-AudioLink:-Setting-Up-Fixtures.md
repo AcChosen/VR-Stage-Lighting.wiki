@@ -2,7 +2,6 @@ This is the second part of "AudioLink integration of VRSL" tutorial/wiki series.
 
 - How to add AudioLink VRSL fixtures to the scene and have them react to AudioLink.
 - Going over the different parameters of an AudioLink VRSL Fixture and how to properly set them.
-- Going over how the `AudioLinkController-WithVRSLSmoothing` prefab affects the fixtures at runtime.
 
 
 ## Adding AudioLink VRSL Fixtures To The Scene
