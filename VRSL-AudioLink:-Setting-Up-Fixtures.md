@@ -88,3 +88,14 @@ Lets go ahead and close the Control Panel and lets take a look at the fixtures t
 
 ## Connecting to Audiolink and AudioLink VRSL Fixture Parameters 
 
+Let's click on our first AudioLInk Fixture prefab and get a quick glance at the settings.
+
+![](https://imgur.com/YWSiKvi.png)
+
+Before we nose dive into that, let's address the elephant in the room: How do we connect the fixtures to AudioLink?
+Assuming everything has been set up correctly so far, they should already be connected!
+The fixture shaders themselves have access to the global _AudioTexture shader texture property, so if AudioLink is working properly in your world, the fixtures should appropriately react to them. 
+
+To ensure this, go ahead and hit play in the editor window. In the previous tutorial, we set up USharp Video to be able to play videos inside of the editor. So if that part is setup, you'll see the lights immediately start reacting to the music, as shown here:
+
+![](https://imgur.com/2pejjn9.gif)
