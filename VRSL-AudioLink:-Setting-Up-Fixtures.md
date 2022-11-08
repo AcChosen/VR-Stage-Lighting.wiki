@@ -131,3 +131,55 @@ Here is a comprehensive list and description of each parameter on the AudioLink 
 17. `Cone Length`: (Spotlight/WashlightOnly) This controls the length of the volumetric beam for these fixtures. Increase to make it longer, decrease to make it shorter.
 18. `Max Cone Length`: (Spotlight/WashlightOnly) This controls the maximum length of the volumetric beam. This is from regular cone length in that it actually stretches the mesh of the cone that represents the volumetric. It is recommended not to change this much unless you __really__ need to extend the length of the beam past the default.
 
+You can change any of these properties in play mode OR in edit mode and see how they affect the light in different ways.
+
+
+### AudioLink VRSL Fixture Parameters Demonstration + Color Chord + Texture Sampling
+
+In this section, we will set up our three spotlights in three different ways so we can get an idea of how to use these properties.
+
+For the first spotlight, we're going to change its color to purple, give it a GOBO, and set its band to the Upper Mids.
+
+So first, let's change its color, go to the `Light Color Tint` property, and click on it. A Color picker menu will appear, go ahead and choose a nice purple color!
+
+![](https://imgur.com/BBUow0B.png)
+
+![](https://imgur.com/yKvFDN1.png)
+
+Now let's give it a GOBO! Go to the `Select GOBO` property and set it to 8 to get the "Astro Dots" GOBO. It should look something like this!:
+
+![](https://imgur.com/aU4ceUP.png)
+
+Finally, we will set the band for this fixture to band 2, which is the Upper Mids band in AudioLink. To do this, simply set the `Band` property to 2 like so:
+
+![](https://imgur.com/Ku0BuUL.png)
+
+If we go ahead and hit play, you can see how the band treats the light differently from the others:
+
+
+# ![](https://imgur.com/Q4tfbX8.gif)
+
+
+For the second spotlight, we will enable Color Chord on it while disabling the pulsation feature, give it a wider beam, and then give it a GOBO but remove the spinning feature!
+
+To begin, enable the `Enable Color Chord` checkbox. If you're in edit mode, you won't see anything change until you are in play mode. 
+
+
+![](https://imgur.com/20wZ5NR)
+
+Next, we'll give a wider beam. Set the `Cone Width` property to 5. This should give it a much wider beam that covers a bigger area, like so:
+
+![](https://imgur.com/pB8kGPs.png)
+
+Next, we'll give it another GOBO and disable the spinning feature. Go to the `Select GOBO` property and set that to 4. This will give it the "5-Pointed Star" GOBO. Click the `Enable Auto Spin` property to disable the spinning feature as well. If you have "Animated Properties" enabled in your scene view, you should see the gobo stop spinning as well.
+
+![](https://imgur.com/bL7N6OQ.png)
+
+Finally, we'll also disable the AudioLink pulsing by toggling the `Enable Audio Link` property. Even though Color Chord is an AudioLink-specific feature, this property only disables the default pulsation feature for AudioLink, but Color Chord will still function as normal at runtime. It should look something like this:
+
+![](https://imgur.com/9HYTCU8.png)
+
+Go ahead and hit the play button and see how this fixture now differs from the others. It should look something like this:
+
+![](https://imgur.com/ZOKDMDj.png)
+
