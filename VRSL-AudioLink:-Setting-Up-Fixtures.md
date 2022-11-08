@@ -4,7 +4,7 @@ This is the second part of "AudioLink integration of VRSL" tutorial/wiki series.
 - Going over the different parameters of an AudioLink VRSL Fixture and how to properly set them.
 
 
-## Adding AudioLink VRSL Fixtures To The Scene
+# Adding AudioLink VRSL Fixtures To The Scene
 
 All of AudioLink Prefabs for VRSL are located in `Assets/VR-Stage-Lighting/Prefabs/AudioLink` and can be dragged in as normal. For this tutorial, however, we will be using the VRSL Control Panel to spawn our fixtures instead as it's a bit easier to access.
 
@@ -83,7 +83,7 @@ And if we open up the dropdown for one of the fixtures, we can see all the setti
 
 These settings are identical to the ones on the AudioLink VRSL Script that is on the fixture prefab itself. The settings here are copied verbatim for the sake of convenience. We are mentioning this now so you can keep this in the back of your mind when you are working on large projects and want to mass-edit many fixtures at once.
 
-Lets go ahead and close the Control Panel and lets take a look at the fixtures themselves.
+Let's go ahead and close the Control Panel and lets take a look at the fixtures themselves.
 
 ## Connecting to Audiolink and AudioLink VRSL Fixture Parameters 
 
@@ -91,7 +91,7 @@ Let's click on our first AudioLInk Fixture prefab and get a quick glance at the 
 
 ![](https://imgur.com/YWSiKvi.png)
 
-### Connecting The Fixtures To AudioLink
+## Connecting The Fixtures To AudioLink
 
 Before we nose dive into that, let's address the elephant in the room: How do we connect the fixtures to AudioLink?
 Assuming everything has been set up correctly so far, they should already be connected!
@@ -103,7 +103,7 @@ To ensure this, go ahead and hit play in the editor window. In the previous tuto
 
 As you can see here, all 3 fixtures are reacting to the `Bass` band of AudioLink, which is the default band when you spawn a new VRSL AudioLink fixture. If you can confirm the lights reacting to AudioLink, let's go ahead and learn about the actual parameters to get these lights to actually look good.
 
-### AudioLink VRSL Fixture Parameters
+## AudioLink VRSL Fixture Parameters
 
 Here is a comprehensive list and description of each parameter on the AudioLink VRSL Script. Each parameter will be numbered and its description and number will be written below it. 
 **NOTE: THIS IS MOSTLY A MASSIVE INFORMATION DUMP ABOUT THE VRSL SCRIPT. THIS IS BETTER USED AS A REFERENCE GUIDE FROM HERE ON OUT FOR THE NEXT FEW SECTIONS OF THE TUTORIAL. IF YOU ALREADY HAVE AN IDEA OF HOW THESE WORK, GO AHEAD AND MOVE ON TO THE NEXT SECTION.**
@@ -133,7 +133,7 @@ Here is a comprehensive list and description of each parameter on the AudioLink 
 You can change any of these properties in play mode OR in edit mode and see how they affect the light in different ways.
 
 
-### AudioLink VRSL Fixture Parameters Demonstration + Color Chord + Texture Sampling
+## AudioLink VRSL Fixture Parameters Demonstration + Color Chord + Texture Sampling
 
 In this section, we will set up our three spotlights in three different ways so we can get an idea of how to use these properties.
 
@@ -181,4 +181,18 @@ Finally, we'll also disable the AudioLink pulsing by toggling the `Enable Audio 
 Go ahead and hit the play button and see how this fixture now differs from the others. It should look something like this:
 
 ![](https://imgur.com/ZOKDMDj.png)
+
+## Setting Up Texture Sampling with USharp Video
+
+So for the final fixture, we're going to have this fixture sample from our video texture. Similar to the previous tutorial, in this example, we are using USharp Video, so in this tutorial, we'll be going over how to set it up with that video player.
+
+The first challenge we'll have to overcome is exporting the USharp Video's output into a render texture that we can sample from. Thankfully, USharp Video has a pretty simple way of doing this for us. What we'll want to do first is create an empty game object and add the `Render Texture Output` script component to it. After that, hit the `Convert to UdonBehaviour` button on the script. It should look something like this: 
+
+![](https://imgur.com/5PDw8KN.png)
+
+As noted by the warning in our script, it says we need to add a source video player for it to export from. So go ahead and drag our USharpVideo prefab into the script's `Source Video Player` property like so:
+
+![](https://imgur.com/wTo6S3d.png)
+
+
 
