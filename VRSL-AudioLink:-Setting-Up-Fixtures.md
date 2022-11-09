@@ -203,7 +203,7 @@ And save it somewhere useful, like the root Assets folder. This is the texture o
 ![](https://imgur.com/IiooFlE.png)
 
 
-You should now have a file called `VideoOutputTexture` somewhere in your project folder. The script we added to the empty game object will be how our video player gets sent to a render texture, so it'll be a good idea to rename your empty game object to something that will explain the scripts purpose. We named ours "Render Texture Output".
+You should now have a file called `VideoOutputTexture` somewhere in your project folder. The script we added to the empty game object will be how our video player gets sent to a render texture, so it'll be a good idea to rename your empty game object to something that will explain the purpose of the script. We named ours "Render Texture Output".
 
 The next step is to set this texture to be the texture that the VRSL AudioLink fixture should sample from. To do that, open up the VRSL Control Panel and click the `Show Options` Button. You should see something like this:
 
@@ -229,3 +229,19 @@ By default, the fixture will sample from the very center of our texture. In this
 And that should be it. Your spotlight will now sample from your video texture. Here is the final preview of what that should look like. The main color in my example video is yellow as the video contains mostly a static image, so the light will now flash yellow.
 
 ![](https://imgur.com/dosbmEB.gif)
+
+Here's a preview of it in-game:
+
+![](https://imgur.com/9Kohuf9.gif)
+
+# Finishing Up
+
+And that will be it for this page! This is what we've covered in depth:
+
+- How to add fixtures with the control panel and how to connect them to AudioLink
+- What properties are available to AudioLink fixtures
+- How to change those properties in the inspector
+- How to set up Video Texture Sampling with the Usharp Video Player.
+
+
+For the next tutorial, we will look at how to actually control and animate the fixtures to do different things. You can get to that tutorial from here: [VRSL AudioLink: Controlling Fixtures](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-AudioLink:-Controlling-Fixtures)
