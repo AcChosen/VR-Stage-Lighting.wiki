@@ -1,4 +1,4 @@
-This is the final part of the "AudioLink integration of VRSL" tutorial/wiki series. This page is a continuation of the previous tutorial, [VRSL AudioLink: Setting Up Fixtures](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-AudioLink:-Setting-Up-Fixtures) Before you begin this page, ensure that you have gone through that tutorial first and been through all the prerequisites for that tutorial as well as many things may not make sense/will be shown without much context unless you have been through the previous tutorial. In this section, we will be looking at:
+This is the 3rd part of the "AudioLink integration of VRSL" tutorial/wiki series. This page is a continuation of the previous tutorial, [VRSL AudioLink: Setting Up Fixtures](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-AudioLink:-Setting-Up-Fixtures) Before you begin this page, ensure that you have gone through that tutorial first and been through all the prerequisites for that tutorial as well as many things may not make sense/will be shown without much context unless you have been through the previous tutorial. In this section, we will be looking at:
 
 - Creating Custom Animations for Fixtures
 - Creating a simple color-changing/movement-changing controls with Animators 
@@ -131,4 +131,37 @@ Now, we need to ensure that the animator is actually going to __play__ the anima
 ![](https://imgur.com/gDTtfqV.gif)
 
 
+You'll notice that the Animator window is blank, this is because we don't have an object selected that has an animator yet. Go ahead and reselect our Left Spotlight root object that has our `Animator` component on it. Once you do, you should see the animator window populate with some animation states.
+
+![](https://imgur.com/xDZ7lZe.png)
+
+And if you check inside the animator, you'll see that from the default Entry state, you'll see the name of our animation, `Spotlight-Movement-Circle` coming straight out of it. This means that as soon as we enter the world, this animation we created will start to play. 
+
+Let's go ahead and test that. First, just for the sake of our sanity, we'll go ahead and disable AudioLink and enable Color Chord so that we can see what the light is doing without it flashing a bunch. To do this, hit these two parameters on your AudioLink VRSL script so that they are in this state.
+
+![](https://imgur.com/9wbtmod.png)
+
+So now if we go ahead and hit play in the editor, we should see our little spotlight spin around with ColorChord
+
+![](https://imgur.com/AoO1ngO.png)
+
+
+
+Let's test it in-game!
+
+![](https://imgur.com/9V4zK74.gif)
+
+Yep working as expected!
+
+# Finishing Up
+
+In this section, we learned how to:
+
+- Add an Animator
+- Create a moving animation for a spotlight
+- Adding the animation to the animator and tweaking it
+
+In part 2, we will go over how to animate the special properties of a light such as color or audiolink band! You can get to part 2 here: 
+
+[VRSL AudioLink: Controlling Fixtures Part 2](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-AudioLink:-Controlling-Fixtures-Part-2)
 
