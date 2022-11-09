@@ -72,7 +72,7 @@ The animation tab should now appear in that window, prompting you to create an a
 
 ![](https://imgur.com/w2HVBiX.png)
 
-A dialog box should appear prompting you to name and save your animation somewhere. Lets save it under our `VRSL-Animations` folder and name it "Spotlight-Movement-Circle". You should now have an animation clip in your project folder and the animation clip itself loaded into your animation window.
+A dialog box should appear prompting you to name and save your animation somewhere. Let's save it under our `VRSL-Animations` folder and name it "Spotlight-Movement-Circle". You should now have an animation clip in your project folder and the animation clip itself loaded into your animation window.
 
 ![](https://imgur.com/g03ET8p.png)
 
@@ -81,5 +81,54 @@ To begin animating, we need to start laying down some keyframes. We can do this 
 ![](https://imgur.com/PfqBQiO.gif)
 
 ![](https://imgur.com/hRBQE4t.png)
+
+
+From here, all we need to do now is make a few more keyframes. To make a new key frame, move the animation head over a few frames and then hit the record button, and move the spotlight a little bit to the right and down like so.
+
+![](https://imgur.com/ueHDL5Sl.png)
+
+From here, you do it again but just down a little bit now. The idea is to create a sort of 8-pointed star of keyframes like so: 
+
+![](https://imgur.com/UVJlPfA.png)
+
+![](https://imgur.com/C8GADoL.gif)
+
+
+The next step is to ensure that our animation doesn't have any unnatural curves. By default in unity, animations have a bezier curve kind of smoothing effect to their in-between frames (the frames between key frames). For certain animations, this can kind of create a bit of an unnatural look, and our circular animation would probably fit that bill.
+
+To remove the smoothing, open up the `Curves` tab on the bottom left of the animation window next to the `Dopesheet` tab. You should see something like this:
+
+![](https://imgur.com/2fOsPdG.png)
+
+Go ahead and highlight all the curves in this window, right-click and select `Both Tangents` then `Linear`. I won't explain entirely what this means, but basically, it sets all the curves to have in between frames that are as straight as possible without any weird curves or bending. After you've done this, go ahead and head back to the `DopeSheet` tab.
+
+
+![](https://imgur.com/6JzBJjG.gif)
+
+So, one thing you may notice is if you were to preview this animation, it would move fast, like, really fast.
+
+![](https://imgur.com/lWCh4yH.gif)
+
+
+That is because our animation is only 16 frames long. For a game that runs at 90 FPS, 16 frames will go by extremely quickly. To make our animation longer, highlight all the keyframes in the dopesheet. Once you do, you should see a blue line in the middle of the timeline that hangs out a little in front of the last keyframe. Click and drag that blue line to the right. This will "scale" the keyframes forward, spreading them out evenly, thus making the animation longer.
+
+![](https://imgur.com/oCh45zE.png)
+
+![](https://imgur.com/hWuSh9z.gif)
+
+
+If you preview the animation now, it should look something more like this!:
+![](https://imgur.com/bbORSOK.gif)
+
+Your first movement animation is now complete. Of course, you can tweak/fine-tune it to be a bit more smooth and a bit rounder, but for now, we have something that is functional as a movement animation. 
+
+Now, we need to ensure that the animator is actually going to __play__ the animation once we are in-game. Go ahead and open the `Animator` window by going to the top and clicking `Window` then `Animation` then `Animator`.
+
+![](https://imgur.com/dIEoJXq.png)
+
+![](https://imgur.com/Gk2zv03.png)
+
+![](https://imgur.com/gDTtfqV.gif)
+
 
 
