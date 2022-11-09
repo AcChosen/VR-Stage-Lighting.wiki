@@ -56,4 +56,30 @@ We're now ready to animate!
 
 ### Animating the fixture: Making the Fixture Move
 
+As stated earlier in this tutorial series, spotlight and washlight movement are determined by the position of the object in the fixture's `Target To Follow` parameter. By default this object is set to an object called `PanTiltTarget` which is a child object that is included with spotlight and washlight prefabs. 
+
+To make our fixture move around, we need to make the `PanTiltATarget` object move around! Wherever we place our `PanTiltTarget` object in the world, the spotlight automatically adjusts itself to ensure that it is always pointing at the object. This means that animating the `PanTiltTarget` will also animate our spotlight! Let's test that out by making a simple circular animation.
+
+For this example, we'll make the spotlight spin in a circle. To do this, open up the Left Spotlight's children in the hiearchy and click the `PanTiltTarget` object like so:
+
+![](https://imgur.com/2jIY1iK.png)
+
+From here we will want to look at the Animation window in unity. If you don't have the Animation window, right-click the name of an open tab on a window and click `Add Tab` then click `Animation`.
+
+![](https://imgur.com/3PIv1MA.png)
+
+The animation tab should now appear in that window, prompting you to create an animation for the PanTiltTarget option. Go ahead and click the `Create` button to create a new animation.
+
+![](https://imgur.com/w2HVBiX.png)
+
+A dialog box should appear prompting you to name and save your animation somewhere. Lets save it under our `VRSL-Animations` folder and name it "Spotlight-Movement-Circle". You should now have an animation clip in your project folder and the animation clip itself loaded into your animation window.
+
+![](https://imgur.com/g03ET8p.png)
+
+To begin animating, we need to start laying down some keyframes. We can do this by selecting the big red record button at the top left of the animation window. This will record any change we make to the `PanTiltTarget` object into a keyframe. Let's hit that button and move the `PanTiltTarget` object forward a bit. Notice how when you move the `PanTiltTarget` object, the spotlight moves as well, following the target as expected.
+
+![](https://imgur.com/PfqBQiO.gif)
+
+![](https://imgur.com/hRBQE4t.png)
+
 
