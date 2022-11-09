@@ -194,5 +194,38 @@ As noted by the warning in our script, it says we need to add a source video pla
 
 ![](https://imgur.com/wTo6S3d.png)
 
+Next, we'll need to create a render texture for the video player to output from. The script has a button that does this for us. Hit the big `Setup Output Texture` button. This will pop up a small dialog box that says `Render Texture Creator`. Go ahead and leave it at its defaults and hit Create Texture.
+
+![](https://imgur.com/sTD9loI.png)
+
+And save it somewhere useful, like the root Assets folder. This is the texture object you'll be sampling from.
+
+![](https://imgur.com/IiooFlE.png)
 
 
+You should now have a file called `VideoOutputTexture` somewhere in your project folder. The script we added to the empty game object will be how our video player gets sent to a render texture, so it'll be a good idea to rename your empty game object to something that will explain the scripts purpose. We named ours "Render Texture Output".
+
+The next step is to set this texture to be the texture that the VRSL AudioLink fixture should sample from. To do that, open up the VRSL Control Panel and click the `Show Options` Button. You should see something like this:
+
+![](https://imgur.com/ciIkZ0j.png)
+
+
+In the control panel, there will be a section that says `VRSL AudioLink Target Sample Texture` as well as a slot for a texture object to go in. Drag your `VideoOutputTexture` render texture into that slot and hit the "Force Update Target Sample Texture Button" like so:
+
+![](https://imgur.com/C44Zg3s.png)
+
+Congratulations, you have now set up your fixtures to be able to sample from your USharp Video Player.
+
+Now, we can enable texture sampling on our final fixture and set our texture coordinates for where we want to sample in our video.
+
+To do this go to our 3rd spotlight and check the `Enable Color Texture Sampling` property. This will turn on texture sampling for this specific fixture. 
+
+![](https://imgur.com/zLXgH5s.png)
+
+By default, the fixture will sample from the very center of our texture. In this example, since the only color in my chosen example video is no in the center, we will move the sampling point a little bit to the right. Use the `Texture Sampling Coordinates` property to choose a spot to sample your video from. I chose (0.6, 0.5) as increasing the X value moves the point to the right a little bit.
+
+![](https://imgur.com/vu1euS2.png)
+
+And that should be it. Your spotlight will now sample from your video texture. Here is the final preview of what that should look like. The main color in my example video is yellow as the video contains mostly a static image, so the light will now flash yellow.
+
+![](https://imgur.com/dosbmEB.gif)
