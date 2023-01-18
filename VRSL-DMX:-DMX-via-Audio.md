@@ -16,6 +16,8 @@ Here are the requirements to make DMX via Audio work:
 
 - Unity 2019.4+
 
+- DMX Software of your choice (We're using QLC+ for this tutorial)
+
 
 # Setting up the Requirements
 
