@@ -2,6 +2,8 @@ DMX via Audio refers to the new feature set released as a standalone add-on to V
 
 As this addon is standalone, it does *not* need the full installation of VRSL into a unity project for it to work properly. The add-on .unitypackage file alone will suffice. It still will need, however, the VRSL grid node in order to generate the signals from DMX into their appropriate audio signals.
 
+If you want to watch this tutorial in video format, you can watch it [here.](https://youtu.be/dDLCTZjOWro)
+
 # Requirements
 
 Here are the requirements to make DMX via Audio work:
