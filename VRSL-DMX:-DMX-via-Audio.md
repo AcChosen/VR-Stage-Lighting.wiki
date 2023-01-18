@@ -104,4 +104,25 @@ SideNote:
 
 - `12-Bit Audio DMX` - This tells what "mode" VRSL Audio DMX is in. There are two modes: 8-bit/Channel mode. and 12-bit/Channel mode. 12 Bit mode is the default mode and allows 12 channels of DMX to be sent through the audio signals. 8 Bit mode is a downscaled version of 12-bit mode and only allows 8 bits of DMX to be sent through. The advantage of 8 Bit mode is that due to there being fewer channels, there is less chance for harmonic interference between the channels which may cause data inaccuracies. It also reduces the load on the pc generating the signals. 12 Bit mode is still default as it is more than stable enough for the majority of scenarios and 8-bit mode should be used only if you don't need as many channels and are extremely concerned about performance. To change the mode in the VRSL Grid node, open the `settings.properties` file (located with the grid node .exe) in notepad and set the `twelveBitMode` property to `false` or `true`, save the changes, and restart the VRSL Grid node.
 
+### Connecting QLC+ To the Grid Node.
+
+This tutorial will assume you have an idea of how Artnet and the grid node work with regards to that, so it will try to quickly just show the steps of getting QLC+ connected and ready to output audio DMX with the grid node.
+
+1. Open QLC+ and add extra universes in the `Input/Output` tab until you hit universe 10.
+
+![](https://imgur.com/KAeAjXb.png)
+
+2. Set Universe 10's Output to `127.0.0.1`. 
+
+![](https://imgur.com/4cxhbAX.png)
+
+3. Go to the Simple Desk tab and set the Universe to 10
+
+![](https://imgur.com/VVUrzwE.png)
+
+From there you can enter using the first 12 channels to control manually toggle the channels (This is good for testing purposes)
+
+## Setting Up With the Unity Editor
+
+
 
