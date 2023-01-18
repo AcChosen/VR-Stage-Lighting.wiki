@@ -70,7 +70,11 @@ First, we'll go over the features in the top right corner:
 
 - `Target Audio Device` - This is the surround sound audio device (Virtual Audio Cable) that the audio DMX signals will be traveling through to get to OBS. For this tutorial, we'll be setting this to Cable "B" which we've previously set up to be a surround-sound audio device.
 
+![](https://imgur.com/lMMZJiR.png)
+
 - `Dummy Audio Device` - This is the stereo audio Device (Virtual Audio Cable) that the audio DMX signals will be traveling through to get to the Unity Editor. The audio travels through the left channel, where Unity can pick it up as a microphone device inside the editor. A script is set up in Unity to get these signals. For this tutorial, we'll be setting this to Cable "A", which should still be a stereo audio device by default.
+
+![](https://imgur.com/N8XpQOo.png)
 
 - `Enable Dummy Audio Output` - This toggle simply enables or disables the Dummy Audio Device output. Disabling this can save some processing power if needed, but it is not recommended especially if you wish to use the Unity Editor to see your audio DMX changes in real time. This is enabled by default.
 
