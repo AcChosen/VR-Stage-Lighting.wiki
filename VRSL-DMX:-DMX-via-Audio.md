@@ -1,4 +1,4 @@
-DMX via Audio refers to the new feature set released as a standalone add-on to VRSL that allows users to send DMX data through extra surround sound audio channels in a 5.1-enabled stream to control udon sharp scripts across multiple instances. The feature uses a very rudimentary version of amplitude modulation to convert DMX signals into different audio signals that can be detected as simple boolean (On/Off) states. 
+DMX via Audio refers to the new feature set released as a standalone add-on to VRSL that allows users to send DMX data through extra surround sound audio channels in a 5.1-enabled stream to control udon sharp scripts across multiple instances. The feature uses a very rudimentary version of amplitude modulation to convert DMX signals into different audio signals that can be detected as simple boolean (On/Off) states. It can either send 8 or 12 bits/booleans of DMX data.
 
 As this addon is standalone, it does *not* need the full installation of VRSL into a unity project for it to work properly. The add-on .unitypackage file alone will suffice. It still will need, however, the VRSL grid node in order to generate the signals from DMX into their appropriate audio signals.
 
@@ -80,6 +80,20 @@ First, we'll go over the features in the top right corner:
 
 - `Enable Dummy Audio Output` - This toggle simply enables or disables the Dummy Audio Device output. Disabling this can save some processing power if needed, but it is not recommended especially if you wish to use the Unity Editor to see your audio DMX changes in real time. This is enabled by default.
 
+Next, we'll look at the center section:
+
+![](https://imgur.com/vt0r4Pb.png)
+
+ - `Enable ArtNet via AM` - This button starts and stops the Audio DMX output. AM stands for "Amplitude Modulation" and Artnet is the DMX network protocol the grid node uses to grab DMX data.
+
+- `Target Audio Channel`  - This is the surround sound channel that the Audio DMX will be output from. By default, it is set to 2 which is the `Center` channel in windows. 0 and 1 are the standard stereo `Left` and `Right` channels so you generally don't want to output it to those channels as that is where standard audio would normally be outputted to. It is possible to use Audio DMX in conjunction with surround sound-up mixers as long as you are willing to sacrifice a channel for it (we recommend the center or subwoofer channel.) We'll be keeping the defaults for this tutorial.
+
+- `AM Target Universe` - This is the DMX universe that the DMX data will be reading from. It will always read the first 12 channels of the selected universe. By default, it tries to read universe 10, as the first 9 universes are also being outputted to the standard pixel grid node. It can read any universe from 1-12. We'll be keeping the defaults for this tutorial.
+
+Once you have everything set up, you can go ahead and hit the `Enable ArtNet via AM ` to enable the system.
+
+## ![](https://imgur.com/rZjQa5d.png)
 
 
- 
+
+
