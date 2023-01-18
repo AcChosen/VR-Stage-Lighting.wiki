@@ -16,7 +16,7 @@
 - [Your First Stream](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Your-First-Stream)
 - [Lighting Your World](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Lighting-Your-World)
    - [Making a Patch Sheet](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Making-a-Patch-Sheet)
-- [DMX via Audio](https://github.com/AcChosen/VR-Stage-Lighting/wiki/DMX-via-Audio)
+- [DMX via Audio](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-DMX-via-Audio)
 
 ## Appendix
 - [DMX](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Appendix:-DMX)
