@@ -122,7 +122,7 @@ This tutorial will assume you have an idea of how Artnet and the grid node work 
 
 From there you can enter using the first 12 channels to control manually toggle the channels (This is good for testing purposes)
 
-## Setting Up With the Unity Editor
+# Setting Up With the Unity Editor
 
 
 
