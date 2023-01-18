@@ -96,6 +96,10 @@ Once you have everything set up, you can go ahead and hit the `Enable ArtNet via
 
 ## ![](https://imgur.com/rZjQa5d.png)
 
+SideNote: 
 
+![](https://imgur.com/rZjQa5d.png)
+
+- `12-Bit Audio DMX` - This tells what "mode" VRSL Audio DMX is in. There are two modes: 8-bit/Channel mode. and 12-bit/Channel mode. 12 Bit mode is the default mode and allows 12 channels of DMX to be sent through the audio signals. 8 Bit mode is a downscaled version of 12-bit mode and only allows 8 bits of DMX to be sent through. The advantage of 8 Bit mode is that due to there being fewer channels, there is less chance for harmonic interference between the channels which may cause data inaccuracies. It also reduces the load on the pc generating the signals. 12 Bit mode is still default as it is more than stable enough for the majority of scenarios and 8-bit mode should be used only if you don't need as many channels and are extremely concerned about performance. To change the mode in the VRSL Grid node, open the `settings.properties` file (located with the grid node .exe) in notepad and set the `twelveBitMode` property to `false` or `true`, save the changes, and restart the VRSL Grid node.
 
 
