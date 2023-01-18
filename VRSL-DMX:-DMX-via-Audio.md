@@ -18,6 +18,8 @@ Here are the requirements to make DMX via Audio work:
 
 - DMX Software of your choice (We're using QLC+ for this tutorial)
 
+- USharp Video (For the Example Scenes and this tutorial only)
+
 
 # Setting up the Requirements
 
