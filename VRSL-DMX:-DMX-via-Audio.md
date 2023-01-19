@@ -197,6 +197,49 @@ There are 12 Channels of DMX, each with its own settings and values. You can sho
 - `Spam Exit Function?` - When this is checked, the Exit Function will be repeatedly called while the state of the channel is set to `FALSE` and will only stop calling when the state is `TRUE`. It is not recommended to have this enabled except in very specific scenarios.
 
 
+The function calls use the `SendCustomEvent` method on the UdonSharp Behaviours, so treat the `Entry Function` and `Exit Function` Fields like they are parameters for that method.
+
+
+# The VRSL Audio DMX Scripts/Prefabs: Using the `EDITOR` Version
+
+Here are the steps to test VRSL Audio DMX inside of the editor using the `EDITOR` script in the example scene. Make sure you have the `GAME` version of the prefab disabled:
+
+1. Click the `Populate Device List` button to populate the `Devices` array in the inspector with the names of the microphone devices on your computer.
+
+![](https://imgur.com/zHjdJqx.png)
+
+2. Find the device that you listed as the `Dummy Audio Device` in the VRSL Grid Node. For this tutorial that would CABLE "A". Find the element number next to it and put that number inside of the `Editor Device ID` field.
+
+![](https://imgur.com/B8epyQs.png)
+
+3. Go ahead and hit the play button in the editor.
+
+Assuming you have hit the `Enable Artnet via AM` button in the VRSL Grid Node and have it properly set up to receive DMX from your DMX software of choice, it should start working on the first 12 DMX Channels of the AM Target Universe.
+
+![](https://imgur.com/bxHXXmJ.png)
+
+- The first three channels open and close the 3 colored doors.
+- The next four channels set the counter value via binary. The counter can go from 0-15.
+- The 8th channel enables and disables the CO2 cannon.
+
+# The VRSL Audio DMX Scripts/Prefabs: Using the `GAME` Version
+
+Here are the steps to test VRSL Audio DMX inside of VRChat with the example scene. Make sure you have the `EDITOR` version of the prefab disabled:
+
+1. Ensure that the `VRC AVPro Video Speaker` component on the prefab is pointing to the correct surround sound channel that you will be sending your DMX Data down.
+
+![](https://imgur.com/HVHb7zX.png)
+
+2. If needed, hit the `Copy Channel Settings From Editor Mode Version` button to copy your channel settings from the `EDITOR` version of the script to the `GAME` version. The `GAME` version inside of the example scene should already be identical to the Editor Version.
+
+![](https://imgur.com/dcDJDLl.png)
+
+3. Go to the `USharpVideo` prefab in the hierarchy and set your VRCDN or Twitch stream you plan to test with as the default URL. The video player should already have stream mode set to default.
+
+![](https://imgur.com/hLDMu1i.png)
+
+
+
 
 
 
