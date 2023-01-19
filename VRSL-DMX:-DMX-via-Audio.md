@@ -144,7 +144,7 @@ For making your own scenes, you can find the prefabs you need here:
 
 ![](https://imgur.com/PfmYZkc.png)
 
-## The VRSL Audio DMX Scripts/Prefabs: The EDITOR Version
+# The VRSL Audio DMX Scripts/Prefabs: The EDITOR Version
 
 ![](https://imgur.com/yubAK5b.png)
 
