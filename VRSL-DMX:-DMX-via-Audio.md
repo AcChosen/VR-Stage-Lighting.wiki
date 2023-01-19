@@ -8,7 +8,7 @@ If you want to watch this tutorial in video format, you can watch it [here.](htt
 
 Here are the requirements to make DMX via Audio work:
 
-- [The VRSL Grid Node](https://acchosen.gumroad.com/l/xYaPu)
+- [The VRSL Grid Node v2.3+](https://acchosen.gumroad.com/l/xYaPu)
 
 - At least [2 Virtual Audio Cables](https://vb-audio.com/Cable/index.htm?gclid=CjwKCAiAzp6eBhByEiwA_gGq5BXUrT9KX7VV-A5QzUevIEF9VR37dwFvgPhf8PquBNBWJZH0hXJ4choC1hUQAvD_BwE) (We recommend cables A+B).|
 
@@ -144,7 +144,7 @@ For making your own scenes, you can find the prefabs you need here:
 
 ![](https://imgur.com/PfmYZkc.png)
 
-# The VRSL Audio DMX Scripts/Prefabs: The EDITOR Version
+# The VRSL Audio DMX Scripts/Prefabs: The Main Settings
 
 ![](https://imgur.com/yubAK5b.png)
 
@@ -171,6 +171,30 @@ First, we'll look at the top section of the script and go over each parameter.
 - `Devices` - This is a list of all the microphone device names on your computer and how Unity IDs them. Hit the button above to refresh the list if needed.
 
 - `Copy Channel Settings from Game/Editor Mode Version` - This button copies all of the DMX channel settings from the `GAME` mode script into the `EDITOR` script. An inverse button exists on the `GAME` version of the script to grab the channel settings from the `EDITOR` version. Use these buttons to avoid having to constantly make changes between both scripts.
+
+# The VRSL Audio DMX Scripts/Prefabs: The DMX Channel Settings
+
+There are 12 Channels of DMX, each with its own settings and values. You can show/hide channels in the inspector with the drop-down tabs.
+
+![](https://imgur.com/w9OY0Vh.png)
+
+- `CURRENT STATE` - This is the public boolean that represents the current state of the channel. As a boolean, it either displays as `TRUE` or `FALSE`. It becomes true when the audio value is >= the `threshold` value. If the script is referenced in another script, the boolean value can be accessed as `dmxBoolx` with x being the channel number.
+
+- `CURRENT VALUE` - This is the current amplitude audio value of the channel. This value will always be 0 unless it detects that internally the value will be greater than the threshold. 
+
+- `Entry Behaviour` - When the state of the channel is changed to `TRUE`, a public function on the UdonSharp behavior in this field will be called. If you do not want a function to be called when the channel is changed to `TRUE`, leave this field empty. 
+
+- `Entry Function` - When the state of the channel is changed to `TRUE`, a public function on the UdonSharp behavior in the `Entry Behaviour` field will be called. This field holds the name of that function. Leave this field blank if you do not wish for a function to be called.
+
+- `Spam Entry Function?` - When this is checked, the Entry Function will be repeatedly called while the state of the channel is set to `TRUE` and will only stop calling when the state is `FALSE`. It is not recommended to have this enabled except in very specific scenarios.
+
+- `Exit Behaviour` - When the state of the channel is changed to `FALSE`, a public function on the UdonSharp behavior in this field will be called. If you do not want a function to be called when the channel is changed to `FALSE`, leave this field empty. 
+
+- `Exit Function` - When the state of the channel is changed to `FALSE`, a public function on the UdonSharp behavior in the `Exit Behaviour` field will be called. This field holds the name of that function. Leave this field blank if you do not wish for a function to be called.
+
+- `Exit Delay` - Sustaining the `TRUE` state is difficult when VRChat/Unity becomes under load because the audio engine starts to skip or glitch out (causing the value to unintentionally drop below the threshold). This delay allows the `TRUE` state to avoid switching at the wrong time when the audio temporarily cuts out unexpectedly. This does cause switching to the `FALSE` to take longer though. You increase or decrease the amount of delay with the field. The default is 0.25 seconds, though 0.1 is nice if you need quicker response time but still have some sustain. 
+
+- `Spam Exit Function?` - When this is checked, the Exit Function will be repeatedly called while the state of the channel is set to `FALSE` and will only stop calling when the state is `TRUE`. It is not recommended to have this enabled except in very specific scenarios.
 
 
 
