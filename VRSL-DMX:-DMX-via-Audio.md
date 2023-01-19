@@ -228,7 +228,7 @@ Here are the steps to test VRSL Audio DMX inside of VRChat with the example scen
 
 1. Ensure that the `VRC AVPro Video Speaker` component on the prefab is pointing to the correct surround sound channel that you will be sending your DMX Data down.
 
-![](https://imgur.com/bxHXXmJ.png)
+![](https://imgur.com/HVHb7zX.png)
 
 2. If needed, hit the `Copy Channel Settings From Editor Mode Version` button to copy your channel settings from the `EDITOR` version of the script to the `GAME` version. The `GAME` version inside of the example scene should already be identical to the Editor Version.
 
