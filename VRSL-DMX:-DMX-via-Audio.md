@@ -238,7 +238,33 @@ Here are the steps to test VRSL Audio DMX inside of VRChat with the example scen
 
 ![](https://imgur.com/hLDMu1i.png)
 
-Hello
+4. Start streaming, ensuring that you have OBS set up properly to stream with the correct device in 5.1 surround sound mode.
+
+![](https://imgur.com/YE5fs9m.png)
+
+5. Hit the `Build & Test` in the `VRChat SDK Control Panel` and see if changing the DMX channels in your software affect the same functions. You'll see a UI panel that also displays the states of the channels and their values, similar to the ones in the inspector.
+
+![](https://imgur.com/rObxLaL.png)
+
+# The VRSL Audio DMX Scripts/Prefabs: The Example Scene Extra Scripts.
+
+There are 3 example scripts used in the example scene that are controlled by the VRSL Audio DMX Scripts.
+
+- `VRSL_AudioDMX_AnimationToggle` - This allows you to flip a boolean parameter of your choice on a target animator. The function to flip the boolean to `TRUE` is `_EnableAnimation`. The function to flip the boolean to `FALSE` is `_DisableAnimation`.
+
+![](https://imgur.com/MdivsJ0.png)
+
+- `VRSL_AudioDMX_BasicCounter` - This allows you to count up to 255 (8 bits) using 8 channels. The script returns a public integer value which you can use on animators and other scripts. There's also a text display so you can see what value it's currently sitting at in the game. You do not need to hook up all 8 channels to use this script. (The example scene only uses 4) You can also call a function each time the value is changed using the `Target Behaviour` and `Target Function` fields. They work similarly to how they work in the Audio DMX scripts.
+
+  - You can flip a bit in the number to `TRUE` using `_Enable1sPlace`, `_Enable2sPlace`, `_Enable4sPlace`, `_Enable8sPlace`, `_Enable16sPlace`,`_Enable32sPlace`,`_Enable64sPlace`, and `_Enable128sPlace` respectively.
+
+  - You can flip a bit in the number to `FALSE` using `_Disable1sPlace`, `_Disable2sPlace`, `_Disable4sPlace`, `_Disable8sPlace`, `_Disable16sPlace`,`__Disable32sPlace`,`_Disable64sPlace`, and `_Disable128sPlace` respectively.
+
+![](https://imgur.com/T9qQCAY.png)
+
+- `VRSL_AudioDMX_ParticleToggler` - This allows you to start and stop a particle system. Use `_EnableParticles` to start the particle system and `_DisableParticles` to stop the particle system.
+
+![](https://imgur.com/FIDSWqa.png)
 
 
 
