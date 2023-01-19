@@ -124,5 +124,56 @@ From there you can enter using the first 12 channels to control manually toggle 
 
 # Setting Up With the Unity Editor
 
+So let's go ahead and open the example scene. You can find the example scene here:
+
+![](https://imgur.com/04pw50T.png)
+
+This scene has a simple scene with 3 doors, a counter, and a CO2 Particle Cannon hooked up to the two VRSL Audio DMX Scripts. 
+
+For Audio DMX, there are two separate scripts/prefabs, one called `VRSL-AudioDMX-EDITOR` and `VRSL-AudioDMX-GAME`.
+
+- `VRSL-AudioDMX-EDITOR` is intended to be used inside of the Unity Editor and uses the microphone as input. Use this to test your Audio DMX settings locally or use it as a dummy rig for live performances so you can see your audio DMX reacting in real time vs relying on the stream.
+
+- `VRSL-AudioDMX-GAME` is intended to be used inside of VRChat and uses the `VRC AVPro Video Speaker` component as input. With this, you use the `VRC AVPro Video Speaker` component to determine what audio channel the script should try to read DMX from as well as determine which AV Pro video player to observe.
+
+Other than these two differences, these scripts are mostly identical both visually and functionally. However, only one needs to be active at a time. When you're running in Editor, you need to have the `EDITOR` version enabled, and when you are about to build/publish your world, you need to have the `GAME` version enabled. You can disable/enable them with this button at the top let corner of the prefab's inspector.
+
+![](https://imgur.com/fvesBqM.png)
+
+For making your own scenes, you can find the prefabs you need here:
+
+![](https://imgur.com/PfmYZkc.png)
+
+## The VRSL Audio DMX Scripts/Prefabs: The EDITOR Version
+
+![](https://imgur.com/yubAK5b.png)
+
+This is the `EDITOR` version of the Audio DMX Unity Script. For this section of the tutorial, we will be discussing how the script works as well as setting up sending DMX data to it through Unity's microphone class.
+
+First, we'll look at the top section of the script and go over each parameter.
+
+![](https://imgur.com/GYqGNV5.png)
+
+- `Source` - This is the audio source component the script is reading from. By default in the prefab, it is set to the audio source it comes with. You generally don't want to change this unless you want to move the script to a separate object for whatever reason. If you do change it, make sure to copy the settings from the prefab's version of the audio source component.
+
+- `Twelve Bit Mode` - This is the toggle for 12/8 Bit mode on the Unity script side. As stated before, 12-bit mode is enabled by default and allows all 12 channels to be used. When it is disabled, the script is in 8-bit mode, only allowing the first 8 to be used. Again, as stated before, generally you don't want to go to 8-bit mode unless you REALLY need the extra performance and don't need as many channels.
+
+- `Update Rate` - This is how often the script checks if the booleans have changed. Measure in seconds, this offers a bit of a buffer between updates as checking each frame causes some instability. You can increase and decrease the amount of time between each update to increase or decrease responsiveness with this slider. The default is 0.05 seconds.
+
+- `Threshold` - This is the audio amplitude value that each channel must cross before the channel/bit is considered `True`, otherwise it assumes `False`. The actual unit Unity is measuring in is unknown, but 12 seems to be a good spot for the `EDITOR` script. 20 is the default for the `GAME` script. You can increase and decrease this value if needed.
+
+- `Multiplier` - Sometimes the strength of the audio signals is a bit dull with the microphone class, so this multiplier allows you to boost the overall signal if needed. This does not seem to be the case for the `GAME` version of the script, so it is not needed for the sake of consistency. The default is 1, meaning it's not boosted at all.
+
+- `Editor Device ID` - This is the microphone device ID that the script uses to determine which microphone device on your computer to start listening to n play mode. You can find out what IDs go with what device with the two buttons below. 
+
+- `Populate Device List` - This fills the "Devices" array (located below the button) with the names of all the microphone devices on your computer. Use their position in the array to determine which device you want to set in the `Editor Device ID`.
+
+- `Devices` - This is a list of all the microphone device names on your computer and how Unity IDs them. Hit the button above to refresh the list if needed.
+
+- `Copy Channel Settings from Game/Editor Mode Version` - This button copies all of the DMX channel settings from the `GAME` mode script into the `EDITOR` script. An inverse button exists on the `GAME` version of the script to grab the channel settings from the `EDITOR` version. Use these buttons to avoid having to constantly make changes between both scripts.
+
+
+
+
 
 
