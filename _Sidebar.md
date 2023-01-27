@@ -17,6 +17,7 @@
 - [Lighting Your World](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Lighting-Your-World)
    - [Making a Patch Sheet](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Making-a-Patch-Sheet)
 - [DMX via Audio](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-DMX-via-Audio)
+- [Creating Custom DMX Shaders](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Creating-Custom-DMX-Shaders)
 
 ## Appendix
 - [DMX](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Appendix:-DMX)
