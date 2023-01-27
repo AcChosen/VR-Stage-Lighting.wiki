@@ -155,6 +155,14 @@ This way, our fragment shader only needs to grab `i.finalColor` to get the final
 
 You do not need to only send color data, you can also send the dmx data values themselves if needed through the same method.
 
+# Adding it to the VRSL DMX Script
+
+To add your custom DMX shader/material to the VRSL DMX Script, `VRStageLighting_DMX_Static`, you will need to add the script to a game object, add your material to your target mesh object, and then add that object's mesh renderer to the `obj renderers` array at the bottom of the script. This will enable basic instancing functionality as well as allow your custom shader to appear as a fixture in the VRSL Control Panel.
+
+![](https://imgur.com/ezAt7b6.png)
+
+
+
 
 
 
