@@ -22,4 +22,4 @@
 ## Appendix
 - [DMX](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Appendix:-DMX)
 - [Fixture Definitions](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Appendix:-Fixture-Definitions)
-- [Video Tutorials](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Appendix:-Video Tutorials)
+- [Video Tutorials](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Appendix:-Video-Tutorials)
