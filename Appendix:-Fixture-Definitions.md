@@ -167,3 +167,15 @@ This page provides fixture definitions for all DMX light fixtures provided by VR
 | 13 | Dimmer #10 |
 | 14 | Dimmer #11 |
 | 15 | Dimmer #12 |
+
+
+### Screen Space FX - Outline
+| Channel | Data |
+|-----|-----|
+| 1 | Wet/Dry Master |
+| 2 | Threshold |
+| 3 | Glow |
+| 4 | Color Mixture |
+| 5 | Strobe |
+| 5 | Strobe |
+| 5 | Strobe |
