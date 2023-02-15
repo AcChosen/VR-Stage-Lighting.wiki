@@ -176,6 +176,11 @@ This page provides fixture definitions for all DMX light fixtures provided by VR
 | 2 | Threshold |
 | 3 | Glow |
 | 4 | Color Mixture |
-| 5 | Strobe |
-| 5 | Strobe |
-| 5 | Strobe |
+| 5 | Outline Red |
+| 6 | Outline Green |
+| 7 | Outline Blue |
+| 8 | Background Alpha |
+| 9 | Background Mix Method |
+| 9 | Background Mix Method |
+| 9 | Background Mix Method |
+| 9 | Background Mix Method |
