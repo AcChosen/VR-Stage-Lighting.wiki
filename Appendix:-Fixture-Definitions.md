@@ -1,5 +1,7 @@
 This page provides fixture definitions for all DMX light fixtures provided by VRSL.
 
+## Fixtures
+
 ### Disco Ball - 1ch
 | Channel | Data |
 |-----|-----|
@@ -168,6 +170,7 @@ This page provides fixture definitions for all DMX light fixtures provided by VR
 | 14 | Dimmer #11 |
 | 15 | Dimmer #12 |
 
+## Screen Space FX
 
 ### Screen Space FX - Outline
 | Channel | Data |
