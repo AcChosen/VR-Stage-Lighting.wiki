@@ -174,13 +174,66 @@ This page provides fixture definitions for all DMX light fixtures provided by VR
 |-----|-----|
 | 1 | Wet/Dry Master |
 | 2 | Threshold |
-| 3 | Glow |
-| 4 | Color Mixture |
-| 5 | Outline Red |
-| 6 | Outline Green |
-| 7 | Outline Blue |
-| 8 | Background Alpha |
-| 9 | Background Mix Method |
-| 9 | Background Mix Method |
-| 9 | Background Mix Method |
-| 9 | Background Mix Method |
+| 3 | Radius |
+| 4 | Glow |
+| 5 | Color Mixture |
+| 6 | Outline Red |
+| 7 | Outline Green |
+| 8 | Outline Blue |
+| 9 | Background Alpha |
+| 10 | Background Mix Method |
+| 11 | Background Red |
+| 12 | Background Green |
+| 13 | Background Blue |
+
+
+### Screen Space FX - Filters
+| Channel | Data |
+|-----|-----|
+| 1 | Wet/Dry Master |
+| 2 | Hue |
+| 3 | Saturation++ |
+| 4 | Saturation-- |
+| 5 | Brightness++ |
+| 6 | Brightness-- |
+| 7 | Contrast++ |
+| 8 | Contrast-- |
+
+
+### Screen Space FX - Chromatic Aberration
+| Channel | Data |
+|-----|-----|
+| 1 | X Axis |
+| 2 | Y Axis |
+
+
+### Screen Space FX - Screen Shake
+| Channel | Data |
+|-----|-----|
+| 1 | Wet/Dry Master |
+| 2 | Hue |
+| 3 | X Strength |
+| 4 | X Speed |
+| 5 | Y Strength |
+| 6 | Y Speed |
+| 7 | Contrast++ |
+| 8 | Contrast-- |
+
+
+### Screen Space FX - Texture Overlay/Scroll
+| Channel | Data |
+|-----|-----|
+| 1 | Wet/Dry Master |
+| 2 | Texture Select |
+| 3 | Texture Mix Method |
+| 4 | Texture Alpha Cutout |
+| 5 | X Scale |
+| 6 | X Scale Direction |
+| 7 | Y Scale |
+| 8 | Y Scale Direction |
+| 9 | X Speed |
+| 10 | X Speed Direction|
+| 11 | Y Speed |
+| 12 | Y Speed Direction |
+
+
