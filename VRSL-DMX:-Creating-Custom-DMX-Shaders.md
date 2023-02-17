@@ -5,7 +5,11 @@ VRSL DMX is intended to be used more like a data protocol rather than a discrete
 
 [Here](https://youtu.be/xObiwrySNZ4) is the video tutorial version of this page.
 
-VRSL DMX works similarly to audiolink in that there is a single CGINC file that you need to include to start creating DMX-compatible world shaders. For avatar shaders, the same file can be found in the`VRSL-AvatarCarePackage.unitypackage` file. The file is called `VRSLDMX.cginc`. For world shaders, you can get to it with this line of code:
+VRSL DMX works similarly to audiolink in that there is a single CGINC file that you need to include to start creating DMX-compatible world shaders. 
+
+For avatar shaders, the same file can be found in the`VRSL-AvatarCarePackage.unitypackage` file. 
+
+The file is called `VRSLDMX.cginc`. For world shaders, you can get to it with this line of code:
 
 `#include "Packages/com.acchosen.vr-stage-lighting/Runtime/Shaders/VRSLDMX.cginc"`
 
