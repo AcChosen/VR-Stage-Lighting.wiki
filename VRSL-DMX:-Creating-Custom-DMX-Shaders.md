@@ -226,14 +226,28 @@ The general use case, however, will be to use the `ReadDMX()` function with `Get
 - `getNineUniverseMode()`
   - Returns the instanced toggle property, `_NineUniverseMode`.
 
-# Adding it to the VRSL DMX Script
+# Adding it to the VRSL DMX Script (World Shaders Only)
 
 To add your custom DMX shader/material to the VRSL DMX Script, `VRStageLighting_DMX_Static`, you will need to add the script to a game object, add your material to your target mesh object, and then add that object's mesh renderer to the `obj renderers` array at the bottom of the script. This will enable basic instancing functionality as well as allow your custom shader to appear as a fixture in the VRSL Control Panel.
 
 ![](https://imgur.com/ezAt7b6.png)
 
 
+# Testing Avatar Shaders
 
+Testing DMX shaders would normally require you to have dmx software and the dmx grid node set up to take data in and set up the mappings and such. However, this is extremely tedious and not very practical, especially for avatar creators who simply want to make sure their avatar is working properly and not have to set up an entire dmx scene and software just to test these features.
+
+In the standard VR Stage Lighting package, however, there are special example scenes that have recorded video of DMX data that avatar authors can use to test their avatars without needing to have an entire software suite setup.
+
+The two scenes are called `VRSL-ExampleScene-AvatarTest-Editor` and `VRSL-ExampleScene-AvatarTest-InGame` respectively. As the names imply, one is for testing the avatar shader in the editor and the other is for testing the avatar in the world. These scenes are located in `Packages\com.acchosen.vr-stage-lighting\Runtime\Example Scenes\DMX-AvatarTesting`
+
+The first scene contains a simple unity video player with a video loaded (that is included with the VR Stage Lighting Package) that plays around with the first 4 channels of dmx on universe 1, using the example 5-channel shader setup to demonstrate their values. Since VRSL DMX runs through a pixel grid,  the pixel grid is included in the video, so that your avatar will also react to those same outputted dmx channels if they are outputted correctly. Just load the scene with your avatar and hit play.
+
+The second scene is similar but has a Usharp Video player inside with a VRCWorld object so that you may build and test the world in game. It contains the same video, but it is extended to test channel 5, which is usually reserved for strobing. The video will automatically play upon loading in the world.
+
+There will be public worlds to properly test dmx compatible avatars in the near future so do look out for that as well!
+
+ 
 
 
 
