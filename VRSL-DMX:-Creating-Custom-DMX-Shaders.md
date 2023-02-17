@@ -15,8 +15,6 @@ This file contains a few instanced defined properties, standard defined properti
 
 It is recommended, if possible, to get the DMX data in the vertex shader rather than the fragment shader. This is because since there is no UV mapping involved when sampling, it is generally faster to sample the data in the vertex shader and send it to the fragment shader through the v2f struct. (If it's not possible, all of the functions will still work in the fragment shader as normal).
 
-In this example, we created a custom parameter in the v2f struct with `float4 finalColor : TEXCOORD1;`, which simply stores the final emission color of our DMX shader. We then use `isDMX()` to determine if we are using DMX at runtime, and adjust the final output of `finalColor` with dmx data accordingly.
-
 ```hlsl
 
 Shader "Unlit/VRSL-TutorialV2"
@@ -130,6 +128,8 @@ Shader "Unlit/VRSL-TutorialV2"
 
 
 ```
+
+In this example, we created a custom parameter in the v2f struct with `float4 finalColor : TEXCOORD1;`, which simply stores the final emission color of our DMX shader. We then use `isDMX()` to determine if we are using DMX at runtime, and adjust the final output of `finalColor` with dmx data accordingly.
 
 This way, our fragment shader only needs to grab `i.finalColor` to get the final output of our DMX color.
 
