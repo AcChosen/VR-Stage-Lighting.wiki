@@ -36,7 +36,7 @@ Shader "Unlit/VRSL-TutorialV2"
     _FinalIntensity ("Final Intensity", Range(0,1)) = 1
 
     // Use this for World Shaders
-    _DMXChannel ("Starting DMX Channel", Int) = 1  //raw dmx channel
+    _DMXChannel ("Starting DMX Channel", Int) = 1
             
     //Use these for Avatar Shaders
     // _Channel ("DMX Channel", Int) = 1
