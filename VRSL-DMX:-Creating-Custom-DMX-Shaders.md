@@ -110,7 +110,7 @@ Shader "Unlit/VRSL-TutorialV2"
                 //check to see if dmx capabilities are enabled, if not, output this base emission color.
                 o.finalColor = isDMX() ? o.finalColor : getBaseEmission();
 
-                //Use the global intensity and final intensity properties to control the outputted intensity of the color
+                //Use the global and final intensity values to control the final strength of the color with udon
                 //good for world shaders that want to be controlled by udon-based sliders.
                 o.finalColor *= getGlobalIntensity() * getFinalIntensity();
                 return o;
