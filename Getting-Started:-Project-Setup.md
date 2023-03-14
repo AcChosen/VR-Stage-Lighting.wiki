@@ -100,7 +100,7 @@ You should be all set now! Your scene is now VRSL Compatible. From here, you mus
 - AudioLink allows you to control your lights from the incoming music of a live stream, allowing it to flash or change colors based on the music coming from a stream or video! Use this method if you intend on controlling the lights from inside the game only as AudioLink provides a good basis for making other in-game controls!
 
 Tutorials for both are on the side under "Getting Started" or you can click them here:
-- [AudioLink](https://github.com/AcChosen/VR-Stage-Lighting/wiki/Getting-Started:-AudioLink)
+- [AudioLink](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-AudioLink:-Start-Here)
 - [DMX](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Start-Here)
 
 
