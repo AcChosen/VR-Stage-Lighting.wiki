@@ -5,7 +5,8 @@ More info about making a Dummy Rig for your venue is available in [VRSL DMX: Lig
 
 ## Using a Dummy Rig
 
-To use a Dummy Rig, open it in Unity, and with the uDesktopDuplicator, forward the preview of the stream into the VRSL for real-time DMX control. These steps will
+These steps will guide you through the process of using an already prepared Dummy Rig.
+#### Since the 9-Universe Update, a newer, now recommended, alternative to uDesktopDuplication has been implemented to allow for direct OSC input instead of needing a full screen. Be sure you know what your dummy rig is using!
 
 ### 0. Have a Dummy Rig
 
@@ -21,9 +22,11 @@ Open your Artnet compatible software of choice. Add and Patch the fixtures in th
 
 ### 2. Launch the Gridnode
 
-Run VRStageLightingGridNode.exe and ensure it's correctly connected to your DMX software.
+Run VRStageLightingGridNode.exe and ensure it's correctly connected to your DMX software. Make sure it is correctly configured for Vertical, Horizontal, or Legacy mode as well. If your dummy rig is using TekOSC, check the box next to `Enable OSC Output`.
 
-### 3. Setup OBS
+#### If your Dummy Rig us using an OSC reader, then you are done here! You should be good to go to start controlling fixtures.
+
+### 3. Setup OBS (**uDesktop ONLY**)
 
 Open OBS and create a new Scene with a 16:9 aspect ratio. Add a new
 window capture source and set “VRStageLightingGridNode.exe” as the
@@ -37,9 +40,8 @@ If needed, resize the grid to fit the entire height of the scene. The resolution
 
 Lock the source and ensure any other sources place go under the node's source so it is not blocked.
 Bring the scene into full screen preview on a separate monitor.
-In OBS, this setting can be found here after right clicking on the scene itself:
 
-### 4. Setup Unity
+### 4. Setup Unity (**uDesktop ONLY**)
 
 Go back to Unity, and ensure that both the game tab and scene tab are
 visible at the same time in a similar manner as shown below as this is only to
@@ -57,7 +59,7 @@ was.
 
 ## Finished
 
-Congrats, you are ready to go! From here, you can start working on your project in SoundSwitch or start creating cues in whatever DMX compatible software/hardware of your choice!
+Congrats, you are ready to go! From here, you can start working on your project in whatever DMX compatible software/hardware of your choice!
 
 This method enables you to see the changes in Unity in real time, and how it would reflect inside of VRChat.
 You can also use the Dummy Rig when it comes time to stream to know how the lights are behaving for viewers without having to be inside VRChat, or deal with latency.
