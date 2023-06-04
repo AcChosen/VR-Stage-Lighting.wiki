@@ -38,9 +38,9 @@ It is required for VRSL's use, and can be acquired [here](https://acchosen.gumro
 
 ---
 
-### - [DesktopDupe and DummyRig](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-DesktopDupe-and-DummyRig)
+### - [TekOSC, DesktopDupe and Dummy Rigs](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-TekOSC,-uDesktopDupe,-and-Dummy-Rigs)
 
-For starting out or programming a show, you are not required to run a stream to use VRSL. This is because uDesktopDuplication can be used to treat a live capture of one of your computer monitors as the incoming feed for VRSL.
+For starting out or programming a show, you are not required to run a stream to use VRSL. This is because either TekOSC or uDesktopDuplication can be used to treat the grid node locally as the incoming feed for VRSL.
 
 ---
 
