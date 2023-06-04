@@ -12,7 +12,7 @@
 ## VRSL DMX
 - [Start Here](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Start-Here)
 - [Using the Gridnode](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Using-the-Gridnode)
-- [DesktopDupe and DummyRig](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-DesktopDupe-and-DummyRig)
+- [TekOSC, DesktopDupe and Dummy Rigs](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-TekOSC,-uDesktopDupe,-and-Dummy-Rigs)
 - [Your First Stream](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Your-First-Stream)
 - [Lighting Your World](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Lighting-Your-World)
    - [Making a Patch Sheet](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Making-a-Patch-Sheet)
