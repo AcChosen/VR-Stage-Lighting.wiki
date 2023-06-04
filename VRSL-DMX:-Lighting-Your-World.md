@@ -77,10 +77,16 @@ Once your fixtures are patched, they can be now be controlled by sending a video
 
 A Dummy Rig is a unity scene with bare minimum objects to give a lighting engineer the feeling of the venue. The light prefabs should be set up with their proper settings and positions, essentially mimicking the actual rig that would be inside of VRChat.
 
-This Dummy Rig allows lighting engineers to see what the lights would look like in VRChat in real time. The Dummy Rig should be provided to engineers by the venue owner via a Unity Package File.
+This Dummy Rig allows lighting engineers to see what the lights would look like in VRChat in real time. The Dummy Rig should be provided to lighting engineers by the venue owner via a Unity Package File.
 
 If making a Dummy Rig, remember that it only needs the fixtures and fake props made from cubes or other simple geometry in the original world, with similar lighting and post processing so that the lighting engineers have an idea of how the lighting is set up.
 
-Be sure to replace your Video Player prefab with the `VRSL-DMX-uDesktopDuplicationReader` prefab from `Assets/VRStageLighting/Prefabs/Other`.
+After fixtures are set up, you will need to replace your regular video player with one that can run off of a local source to receive data.
+
+Since the 9-Universe Update, the TekOSC Reader has been implemented into VRSL. This enables the Grid Node to directly send DMX data via OSC into unity, without the need for an OBS preview and uDesktopDuplication. This is now the recommended method to use for Dummy Rigs, but the uDesktopDuplication reader prefabs still exist for legacy use. 
+
+You can find the TekOSC Grid readers in `Packages/com.acchosen.vr-stage-lighting/Runtime/Prefabs/DMX/GridReader`, simply select the corresponding `-H` or `-V` prefab depending on your grid orientation.
+
+uDesktopDuplication readers can still be found under `Packages/com.acchosen.vr-stage-lighting/Runtime/Prefabs/DMX/{horizontal or vertical} Mode/DMX Reader Screens`.
 
 Finally, export your Dummy Rig as a separate scene in a unity package file and can be easily accessible to your venue performers.
