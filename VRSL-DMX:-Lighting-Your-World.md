@@ -15,7 +15,7 @@ This decision is not permanent.
 The vertical form factor will be placed at the right of a 16:9 video. It supports ~1.7 Universes (871 Channels). The vertical orientation suits venues which prefer square UV mappings.
 
 #### Horizontal
-The horizontal form factor will be placed at the bottom of a 16:9 video. It supports ~3 Universes (1560 Channels). The horizontal orientation suits venues which prefer rectilinear UV mappings. It also provides more channels.
+The horizontal form factor will be placed at the bottom of a 16:9 video. It supports ~3 Universes (1560 Channels). The horizontal orientation suits venues which prefer rectilinear UV mappings. It also provides the most available DMX channels.
 
 #### Legacy
 The legacy form factor is used by venues made with previous versions of VRSL and included for compatibility. If creating a new venue, you should not use this.
