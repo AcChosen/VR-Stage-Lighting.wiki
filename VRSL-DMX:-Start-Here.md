@@ -1,8 +1,10 @@
 This document is to provide a brief overview of what VRSL does, how, and why. From there you can decide what you need to do to start using it.
 
-A DMX Pipeline using VRSL will look something like this.
+A DMX Pipeline using VRSL will look something like this. This chart shows both an overview of both a performance and a dummy rig use case.
 
-![image](https://user-images.githubusercontent.com/107726700/188885160-ce563e33-4243-4b1e-8a9a-a2b0b9e13083.png)
+
+![Flowchart](https://github.com/AcChosen/VR-Stage-Lighting/assets/74078464/db74af92-28db-4c9c-b18e-ae40ba50cb48)
+
 
 There are a few ways to subvert this pipeline for more complex / dedicated solutions, and some will be covered elsewhere on this wiki. For the most part though, what you do will very closesly resemble this chart.
 
