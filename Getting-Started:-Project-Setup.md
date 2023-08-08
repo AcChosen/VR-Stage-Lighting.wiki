@@ -35,7 +35,7 @@ First things first, we'll list the requirements that you need to get started so 
 
 5. Install the newest stable release of uDestkopDuplication.
 6. Install the newest stable release of AudioLink.
-7. Finally, install VRSL 2.0!
+7. Finally, install [VRSL 2.0!](vpm.vrsl.dev)! 
 
 You should now have everything you need for your VRSL-compatible project!
 
