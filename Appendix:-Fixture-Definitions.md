@@ -82,10 +82,10 @@ This page provides fixture definitions for all DMX light fixtures provided by VR
 | 4 | Unused |
 | 5 | Unused |
 | 6 | Dimmer |
-| 7 | Red |
-| 8 | Green |
-| 9 | Blue |
-| 10 | Strobe |
+| 7 | Strobe |
+| 8 | Red |
+| 9 | Green |
+| 10 | Blue |
 | 11 | Unused |
 | 12 | Unused |
 | 13 | Unused |
