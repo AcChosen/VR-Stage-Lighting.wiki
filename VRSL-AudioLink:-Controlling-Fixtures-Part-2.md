@@ -163,5 +163,21 @@ Now the spotlight is able to switch between Red or Yellow by changing the `Color
 
 Enter play mode and check it out (Disable audiolink in the script so you can see it better!):
 
+![](https://imgur.com/qZdenpA.gif)
+
+![](https://imgur.com/ktoQ4yS.png)
+
+![](https://imgur.com/paqBM3B.png)
+
+By switching the `Color` parameter between 0 and 1, we can have a 1 second fade between both colors! 
+
+As you can see you can repeat this process to add a bunch of colors.
+
+![](https://imgur.com/xUPeync.png)
+
+You can also control the AudioLink shader properties with the same method! In this clip, I made a boolean animation parameter that switches between two animations that sets the AudioLink toggle on the meshes. Just like before, this overrides the AudioLink toggle state in the script
+
+![](https://imgur.com/WRxcCAC.gif)
 
 
+This more or less concludes the "Controlling Fixtures" tutorial for now. A continuation may be created later to cover creating a basic script for controlling these animators!
